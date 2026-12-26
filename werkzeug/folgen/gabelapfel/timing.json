@@ -1,0 +1,146 @@
+[
+{
+"scene": "hook",
+"text": "Dieser Apfel kann springen.",
+"start": 0.25,
+"end": 1.445
+},
+{
+"scene": "hook",
+"text": "Und der Trick dahinter steckt auch in deinem Bein.",
+"start": 1.595,
+"end": 3.667
+},
+{
+"scene": "trend",
+"text": "Gerade ist das überall auf Tick Tock:",
+"start": 4.117,
+"end": 5.66
+},
+{
+"scene": "trend",
+"text": "Plastikgabeln in einen Apfel stecken, runterdrücken, loslassen.",
+"start": 5.76,
+"end": 9.525
+},
+{
+"scene": "trend",
+"text": "Und er hüpft.",
+"start": 9.775,
+"end": 10.451
+},
+{
+"scene": "trend",
+"text": "In den U S A hat eine Schule deshalb sogar die Gabeln weggeräumt.",
+"start": 10.951,
+"end": 14.491
+},
+{
+"scene": "warum",
+"text": "Aber warum springt er?",
+"start": 14.991,
+"end": 16.152
+},
+{
+"scene": "warum",
+"text": "Wenn du drückst, verbiegen sich die Gabeln.",
+"start": 16.502,
+"end": 18.535
+},
+{
+"scene": "warum",
+"text": "Deine Kraft ist nicht weg. Sie steckt jetzt im gebogenen Plastik.",
+"start": 18.735,
+"end": 21.728
+},
+{
+"scene": "warum",
+"text": "Du lässt los, das Plastik schnappt zurück, und der Apfel fliegt.",
+"start": 22.078,
+"end": 25.22
+},
+{
+"scene": "lab",
+"text": "Und jetzt wird es verrückt.",
+"start": 25.82,
+"end": 27.0
+},
+{
+"scene": "lab",
+"text": "Neunzehnhundertdreiundsiebzig stellen zwei Forscher Kängurus auf ein Laufband.",
+"start": 27.25,
+"end": 31.307
+},
+{
+"scene": "lab",
+"text": "Mit Atemmaske. Sie wollen wissen, wie anstrengend Hüpfen ist.",
+"start": 31.556,
+"end": 34.804
+},
+{
+"scene": "graph",
+"text": "Eigentlich logisch: Wer schneller ist, braucht mehr Sauerstoff.",
+"start": 35.204,
+"end": 38.328
+},
+{
+"scene": "graph",
+"text": "Aber die Kängurus hüpfen immer schneller, und ihr Verbrauch steigt fast gar nicht.",
+"start": 38.628,
+"end": 42.261
+},
+{
+"scene": "sehne",
+"text": "Der Grund sind wohl ihre Sehnen. Das sind ihre Plastikgabeln.",
+"start": 42.811,
+"end": 45.887
+},
+{
+"scene": "sehne",
+"text": "Bei jeder Landung werden sie gedehnt. Beim Absprung schnappen sie zurück.",
+"start": 46.187,
+"end": 49.587
+},
+{
+"scene": "sehne",
+"text": "So kommt ein Teil der Energie gratis wieder raus.",
+"start": 49.887,
+"end": 52.495
+},
+{
+"scene": "du",
+"text": "Und jetzt fass mal hinten an deine Ferse.",
+"start": 53.095,
+"end": 55.055
+},
+{
+"scene": "du",
+"text": "Dieses feste Band ist deine Achillessehne.",
+"start": 55.355,
+"end": 57.306
+},
+{
+"scene": "du",
+"text": "Wenn du rennst, macht sie genau dasselbe.",
+"start": 57.555,
+"end": 59.538
+},
+{
+"scene": "ende",
+"text": "Du bist also ein kleines bisschen Känguru.",
+"start": 60.038,
+"end": 61.926
+},
+{
+"scene": "ende",
+"text": "Und ein kleines bisschen Gabelapfel.",
+"start": 62.176,
+"end": 64.005
+},
+{
+"scene": "ende",
+"text": "Jetzt bist du schlauer als vorhin. Bis morgen!",
+"start": 64.505,
+"end": 66.591
+}
+]

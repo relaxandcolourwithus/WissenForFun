@@ -1,0 +1,6 @@
+werkzeug/stimme/
+werkzeug/folgen/*/stills/
+werkzeug/folgen/*/*.mp4
+werkzeug/folgen/*/*.wav
+werkzeug/folgen/*/l.txt
+__pycache__/
