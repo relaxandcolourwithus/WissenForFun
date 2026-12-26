@@ -1,6 +1,6 @@
 # WissenForFun: Video-Werkzeug
 
-Hochkant-Erklärvideos (1080x1920, 30 fps, etwa 60-75 s) mit deutscher Erzählstimme, Untertiteln, eigener Musik und Geräuschen. Alles selbst gezeichnet.
+Hochkant-Erklärvideos (1080x1920, 30 fps, etwa 25-40 s) mit deutscher Erzählstimme, Untertiteln, eigener Musik und Geräuschen. Alles selbst gezeichnet.
 
 ## Ablauf (im Ordner werkzeug/)
 1. `sh setup.sh`
@@ -14,6 +14,17 @@ Hochkant-Erklärvideos (1080x1920, 30 fps, etwa 60-75 s) mit deutscher Erzählst
 
 ## Bausteine in lib.js
 tube, ell, rr, pts, fs (Form mit Kontur), text, tag (Schild), arrow, eyes, hand, bein, kaenguru, gabelapfel, frag (Maskottchen Fragezeichen, m=1 Ausrufezeichen), pop/io/out/pr (Bewegung), bg, boden.
+
+## Länge und Tempo
+- Ziel 30-35 s, höchstens 40 s (etwa 65-90 Wörter, 8-12 Sätze). Genau EINE Idee pro Video. Die Vorlage gabelapfel ist mit 67 s zu lang; nur Technik und Stil übernehmen.
+- Sekunde 0-2: verblüffender Satz oder Frage, Bild schon in Bewegung, Titel sichtbar. Keine Begrüßung, kein Anlauf.
+- Mindestens alle 3 s etwas Neues im Bild. Pausen zwischen Sätzen 0.1-0.25 s, nur vor der Pointe länger.
+- Auflösung erst im letzten Drittel, Schluss höchstens 2 s.
+
+## Serien
+- Plan und Stand stehen in `serien.md`, Suchwünsche der Zuschauer in `nachfrage.md`.
+- `serie(name, i, n)` zeichnet das Abzeichen in jeder Szene, `teaser.next = 2; teaser(t, a, 'Frage?')` die Vorschau am Schluss. Mit Abzeichen beginnt der Titel erst bei y=250.
+- Jeder Teil ist für sich verständlich und löst seine eigene Frage auf; am Ende neugierig auf den nächsten machen. Der letzte Teil endet normal mit dem Maskottchen.
 
 ## Gestaltung
 - Titel als Frage groß im allerersten Bild. Eine Geschichte mit Wendung, am Schluss etwas zum eigenen Leben.

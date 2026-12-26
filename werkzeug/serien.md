@@ -1,0 +1,21 @@
+# Serien (18-Uhr-Video, ein Teil pro Tag)
+Fakten jedes Teils vor dem Bauen prüfen. Trägt ein Teil nicht, durch einen besseren zum selben Oberthema ersetzen. Status nach dem Bauen eintragen: gebaut am / gepostet am.
+Gibt der Nutzer einen Teil nicht frei, den Teil am nächsten Tag erneut anbieten und die Serie verschieben.
+
+## 1. Kalender-Chaos (ab 27.12.2026)
+- [ ] Teil 1/3: Warum heißt es "zwischen den Jahren"?
+- [ ] Teil 2/3: Wie 1582 einfach zehn Tage verschwunden sind
+- [ ] Teil 3/3: Warum beginnt das Jahr am 1. Januar?
+
+## 2. Silvester-Geheimnisse (ab 30.12.2026)
+- [ ] Teil 1/3: Woher kommen die Farben im Feuerwerk?
+- [ ] Teil 2/3: Warum knallt der Sektkorken?
+- [ ] Teil 3/3: Warum scheitern gute Vorsätze so oft?
+
+## 3. Warum macht dein Körper das? (danach)
+- [ ] Teil 1/3: Gänsehaut
+- [ ] Teil 2/3: Gähnen steckt an
+- [ ] Teil 3/3: Schrumpelige Finger im Wasser
+
+## Weitere Ideen
+Hier neue Serien ergänzen, bevorzugt aus nachfrage.md.

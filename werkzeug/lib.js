@@ -100,3 +100,6 @@ function boden(y,c){g.fillStyle=c;g.fillRect(0,y,W,H-y);g.fillStyle=INK;g.fillRe
 let SC=[];function frame(t){let i=SC.length-1;while(i>0&&t<SC[i].a)i--;const u=pr(t,SC[i].a,.38);g.setTransform(1,0,0,1,0,0);
  if(i>0&&u<1){SC[i-1].f(t);g.save();g.beginPath();g.arc(540,900,1200*io(u),0,7);g.clip();SC[i].f(t);g.restore();g.beginPath();g.arc(540,900,1200*io(u),0,7);fs(0,18)}else SC[i].f(t);drawCap(t)}
 async function init(){const f=new FontFace('BG','url(font.woff2)',{weight:'800'});await f.load();document.fonts.add(f);document.body.appendChild(cv);await setup();window.ready=1}
+// Serien: Abzeichen "Name · Teil 1/3" ab dem ersten Bild (oben) und Vorschau auf den nächsten Teil am Schluss
+function serie(name,i,n,y=125){tag(`${name} · Teil ${i}/${n}`,540,y,46,INK,YEL,1,-.02)}
+function teaser(t,a,frage,wann='Morgen: '){const s=pop(t,a);tag(wann+'Teil '+(teaser.next||2),540,235,64,INK,WHITE,s,-.02);tag(frage,540,365,62,WHITE,INK,pop(t,a+.25),.015)}
