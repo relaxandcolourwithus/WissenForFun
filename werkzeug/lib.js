@@ -155,3 +155,16 @@ function wanderer(x,ground,s,t,{geh=1,mood=0,look=[1,0],dir=1}={}){const w=Math.
  tube([[30,-260],[82,-200],[120,-235+w*12]],26,'#4DBB62');ell(122,-238+w*12,19,19);fs(SKIN,8);
  ell(0,-355,68,70);fs(SKIN,11);eyes(16,-358,26,19,look[0],look[1],blink(t));g.beginPath();if(mood>0){ell(18,-316,13,16);fs(INK,5)}else{g.arc(18,-325,16,.3,PI-.3);fs(0,7)}
  g.beginPath();g.moveTo(-82,-385);g.quadraticCurveTo(-60,-480,30,-440);g.lineTo(105,-385);g.closePath();fs('#C2452F',10);g.beginPath();g.moveTo(-50,-430);g.quadraticCurveTo(-120,-520,-150,-470);g.quadraticCurveTo(-110,-440,-50,-430);fs(YEL,8)})}
+// Konzert: Leuchtstab (Stern, Ursprung = Griffende), Fan von vorn, Menge als Lichtpunkte auf Rängen
+function stern(x,y,R,c,r=0,lw=9){g.beginPath();for(let i=0;i<10;i++){const q=-PI/2+i*PI/5+r,k=i%2?R*.52:R;i?g.lineTo(x+k*Math.cos(q),y+k*Math.sin(q)):g.moveTo(x+k*Math.cos(q),y+k*Math.sin(q))}g.closePath();fs(c,lw)}
+function leuchtstab(x,y,s,c,{r=0,an=1,ges=0,t=0,look=[0,0]}={}){at(x,y,s,r,()=>{if(an>0){g.globalAlpha=.28*an;ell(0,-255,170,170);g.fillStyle=c;g.fill();g.globalAlpha=.3*an;ell(0,-255,125,125);g.fill();g.globalAlpha=1}
+ tube([[0,-20],[0,-140]],34,WHITE,9);rr(-34,-172,68,36,12);fs('#8D87B8',9);stern(0,-255,100,an>0?c:'#6A6399',0,11);if(ges){eyes(0,-262,24,16,look[0],look[1],blink(t));g.beginPath();g.arc(0,-236,13,.3,PI-.3);fs(0,6)}})}
+function fan(x,ground,s,t,{shirt=BLUE,haut=SKIN,haar='#6B4226',licht=RED,an=1,takt=5,mood=0,look=[0,0],stab=1,lang=0}={}){const w=Math.sin(t*takt+x*.01);at(x,ground-Math.abs(w)*10,s,0,()=>{
+ if(lang){rr(-88,-400,176,210,60);fs(haar,10)}
+ for(const k of[-1,1])tube([[k*34,-90],[k*34,-12]],36,'#3B3561',9);g.beginPath();g.roundRect(-78,-250,156,180,40);fs(shirt,11);
+ tube([[-66,-215],[-112,-140]],30,shirt,9);if(stab)leuchtstab(130+w*26,-330,.62,licht,{r:w*.25,an});tube([[66,-215],[122+w*12,-335]],30,shirt,9);ell(126+w*18,-350,21,21);fs(haut,8);
+ ell(0,-325,76,78);fs(haut,11);g.beginPath();g.moveTo(-80,-325);g.bezierCurveTo(-95,-445,95,-445,80,-325);g.bezierCurveTo(40,-375,-30,-380,-80,-325);fs(haar,9);
+ eyes(0,-318,28,18,look[0],look[1],blink(t+x));g.beginPath();if(mood>0){ell(0,-277,15*mood,16*mood);fs(INK,5)}else{g.arc(0,-285,19,.2,PI-.2);fs(0,8)}})}
+// farbe(reihe, u) mit u = 0..1 links nach rechts
+function menge(y0,y1,reihen,farbe,t,n0=26){for(let i=0;i<reihen;i++){const v=i/(reihen-1),n=n0-Math.round(v*n0*.35),y=lerp(y0,y1,v),R=lerp(9,17,v);g.fillStyle=i%2?'#1B1740':'#231E4E';g.beginPath();g.moveTo(0,y+R*2.2);g.quadraticCurveTo(540,y+R*2.2+55,W,y+R*2.2);g.lineTo(W,y+R*6);g.lineTo(0,y+R*6);g.fill();
+ for(let k=0;k<n;k++){const u=(k+.5)/n,x=u*W,yy=y+110*u*(1-u)+3*Math.sin(t*6+k*1.7+i),c=farbe(i,u,k);if(!c){ell(x,yy,R*.7,R*.7);g.fillStyle='#3A3268';g.fill();continue}g.globalAlpha=.3;ell(x,yy,R*2,R*2);g.fillStyle=c;g.fill();g.globalAlpha=1;ell(x,yy,R,R);g.fill()}}}

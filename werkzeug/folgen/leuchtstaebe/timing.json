@@ -1,0 +1,68 @@
+[
+{
+"scene": "hook",
+"text": "Zehntausende Lichter wechseln gleichzeitig die Farbe.",
+"start": 0.25,
+"end": 2.838
+},
+{
+"scene": "hook",
+"text": "Und keiner drückt einen Knopf! Wer steuert das?",
+"start": 2.988,
+"end": 5.252
+},
+{
+"scene": "show",
+"text": "So feiern Fans gerade bei Bi Ti Ess in Jakarta.",
+"start": 5.552,
+"end": 8.115
+},
+{
+"scene": "probe",
+"text": "Haben die das heimlich geübt? Nein!",
+"start": 8.365,
+"end": 10.258
+},
+{
+"scene": "app",
+"text": "Der Trick passiert vor der Show. Jeder tippt seinen Sitzplatz in eine App.",
+"start": 10.558,
+"end": 13.611
+},
+{
+"scene": "funk",
+"text": "Per Bluetooth wird der Leuchtstab mit diesem Platz verknüpft.",
+"start": 13.811,
+"end": 16.635
+},
+{
+"scene": "punkt",
+"text": "Jetzt ist er mehr als ein Licht. Er ist ein Bildpunkt!",
+"start": 16.985,
+"end": 19.631
+},
+{
+"scene": "pult",
+"text": "Von einem Pult kommt dann das Signal: Reihe sieben, blau! Reihe acht, pink!",
+"start": 19.931,
+"end": 24.395
+},
+{
+"scene": "welle",
+"text": "Und plötzlich läuft eine Welle durchs ganze Stadion.",
+"start": 24.645,
+"end": 27.021
+},
+{
+"scene": "handy",
+"text": "Dein Handydisplay macht es genauso: lauter kleine Lichter, jedes mit festem Platz.",
+"start": 27.371,
+"end": 31.885
+},
+{
+"scene": "ende",
+"text": "Im Konzert bist du also ein Pixel.",
+"start": 32.234,
+"end": 33.894
+}
+]
