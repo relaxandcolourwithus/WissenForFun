@@ -3,7 +3,7 @@ Fakten jedes Teils vor dem Bauen prüfen. Trägt ein Teil nicht, durch einen bes
 Gibt der Nutzer einen Teil nicht frei, den Teil am nächsten Tag erneut anbieten und die Serie verschieben.
 
 ## 1. Kalender-Chaos (ab 27.12.2026)
-- [ ] Teil 1/3: Warum heißt es "zwischen den Jahren"?
+- [x] Teil 1/3: Warum heißt es "zwischen den Jahren"? (gebaut am 27.12.2026, gepostet am: noch offen)
 - [ ] Teil 2/3: Wie 1582 einfach zehn Tage verschwunden sind
 - [ ] Teil 3/3: Warum beginnt das Jahr am 1. Januar?
 

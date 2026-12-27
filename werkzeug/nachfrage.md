@@ -7,7 +7,7 @@ Format: Datum | Suchbegriff | Beliebtheit oder Anstieg | verwendet am
 # Themen aus der weltweiten TikTok-Trendliste
 Quelle: Bildschirmfotos vom Nutzer, 26.12.2026. Das sind Aufrufzahlen, KEINE Content-Lücke. Nur als Aufhänger nehmen, wenn das Thema am Bautag noch aktuell ist; Fakten neu prüfen. Keine echten Personen zeichnen, keine Logos, keine Originalmusik.
 Für Video 1 (12:00) in dieser Reihenfolge, je ein Thema pro Tag. Echte Content-Lücken gehen vor.
-- [ ] Starship-Fang durch SpaceX (22M, Kategorie Kultur, Bildung und Technologie) -> Wie fängt ein Turm eine Rakete aus der Luft? Zuerst per Suche prüfen, was genau gelungen ist. Rakete selbst zeichnen, ohne Logo.
+- [x] (verwendet am 27.12.2026) Starship-Fang durch SpaceX (22M, Kategorie Kultur, Bildung und Technologie) -> Wie fängt ein Turm eine Rakete aus der Luft? Zuerst per Suche prüfen, was genau gelungen ist. Rakete selbst zeichnen, ohne Logo.
 - [ ] Neues Muse-Symbol in WhatsApp (7,5M, Titel auf Deutsch) -> Was ist das neue Symbol, und was kann man einstellen? Nur mit offizieller WhatsApp- oder Meta-Quelle, keine Panikmache, sonst weglassen.
 - [ ] BTS-Konzert in Jakarta (146M) -> Wie wechseln Zehntausende Leuchtstäbe gleichzeitig die Farbe?
 - [ ] Messi beim Abschiedsspiel von Tevez (64M) -> Warum fliegt ein Freistoß um die Kurve? (Magnus-Effekt)

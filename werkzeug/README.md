@@ -15,6 +15,8 @@ Hochkant-Erklärvideos (1080x1920, 30 fps, etwa 25-40 s) mit deutscher Erzählst
 ## Bausteine in lib.js
 tube, ell, rr, pts, fs (Form mit Kontur), text, tag (Schild), arrow, eyes, hand, bein, kaenguru, gabelapfel, frag (Maskottchen Fragezeichen, m=1 Ausrufezeichen), pop/io/out/pr (Bewegung), bg, boden.
 
+Seit 27.12.2026 auch: strahlen, sterne, wolke, konfetti, cyc (Wiederholung), rakete, turm (Greifarme), topf, blatt (Kalenderblatt), jahr (Jahresfigur alt/neu), stadt, wanderer.
+
 ## Länge und Tempo
 - Ziel 30-35 s, höchstens 40 s (etwa 65-90 Wörter, 8-12 Sätze). Genau EINE Idee pro Video. Die Vorlage gabelapfel ist mit 67 s zu lang; nur Technik und Stil übernehmen.
 - Sekunde 0-2: verblüffender Satz oder Frage, Bild schon in Bewegung, Titel sichtbar. Keine Begrüßung, kein Anlauf.
@@ -34,3 +36,5 @@ tube, ell, rr, pts, fs (Form mit Kontur), text, tag (Schild), arrow, eyes, hand,
 
 ## Schon verwendete Themen
 - 2026-12-26 gabelapfel: Bouncy Apple, Federenergie, Kängurus auf dem Laufband (1973), Achillessehne
+- 2026-12-27 turmfang: Wie ein Turm Raketen fängt (Starship-Doppelfang 22.12.2026), Bauchlage, Haltepunkte, keine Landebeine
+- 2026-12-27 zwischen-den-jahren: Kalender-Chaos 1/3, verschiedene Neujahrstage im Mittelalter, Festlegung 1691

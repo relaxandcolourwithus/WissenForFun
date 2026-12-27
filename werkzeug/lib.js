@@ -103,3 +103,55 @@ async function init(){const f=new FontFace('BG','url(font.woff2)',{weight:'800'}
 // Serien: Abzeichen "Name · Teil 1/3" ab dem ersten Bild (oben) und Vorschau auf den nächsten Teil am Schluss
 function serie(name,i,n,y=125){tag(`${name} · Teil ${i}/${n}`,540,y,46,INK,YEL,1,-.02)}
 function teaser(t,a,frage,wann='Morgen: '){const s=pop(t,a);tag(wann+'Teil '+(teaser.next||2),540,235,64,INK,WHITE,s,-.02);tag(frage,540,365,62,WHITE,INK,pop(t,a+.25),.015)}
+// Weitere Bausteine (27.12.2026)
+function cyc(t,a,P){return(((t-a)%P)+P)%P/P}
+function strahlen(c,t,y=820){g.save();g.translate(540,y);g.rotate(t*.06);g.fillStyle=c;for(let i=0;i<14;i++){g.rotate(PI/7);g.beginPath();g.moveTo(0,0);g.lineTo(1700,-170);g.lineTo(1700,170);g.fill()}g.restore()}
+function sterne(t,n=60,y1=1250){for(let i=0;i<n;i++){const x=(i*397)%1080,y=(i*251)%y1,r=2+(i%4)+Math.sin(t*3+i)*1.2;ell(x,y,Math.max(1,r),Math.max(1,r));g.fillStyle=i%5?'#fff':YEL;g.fill()}}
+function wolke(x,y,s,c=WHITE){at(x,y,s,0,()=>{g.beginPath();g.moveTo(-130,40);g.bezierCurveTo(-190,40,-180,-40,-115,-35);g.bezierCurveTo(-110,-110,0,-120,20,-60);g.bezierCurveTo(80,-100,140,-40,105,-15);g.bezierCurveTo(170,-10,160,40,120,40);g.closePath();fs(c,9)})}
+function konfetti(t,a,x0,y0,n=40,k=1){const v=t-a;if(v<0||v>2.5)return;for(let i=0;i<n;i++){const q=i*2.4,sp=(400+(i*83)%700)*k;at(x0+Math.cos(q)*sp*v*.75,y0+Math.sin(q)*sp*v*.7-250*k*v+520*v*v,1,q+v*5,()=>{rr(-15,-9,30,18,5);fs([RED,BLUE,WHITE,'#4DBB62'][i%4],5)})}}
+// Rakete, Mitte = Ursprung, Nase oben, Hitzeschild rechts (Drehung PI/2 = Bauchlage, Nase rechts). fl 0..1 Flamme, halt 0..1 Haltepunkte, voll=1 auch Unterteil-Optik
+function rakete(x,y,s,r=0,{fl=0,halt=0,t=0,look=[0,0],mood=0,typ='schiff',beine=0}={}){at(x,y,s,r,()=>{
+ if(fl>0)for(const k of[-42,0,42]){const L=(150+30*Math.sin(t*40+k))*fl;for(const[w,l,c]of[[34,1,ORG],[18,.62,YEL]]){g.beginPath();g.moveTo(k-w,285);g.quadraticCurveTo(k-w*.9,285+L*l*.7,k,290+L*l);g.quadraticCurveTo(k+w*.9,285+L*l*.7,k+w,285);g.closePath();fs(c,w>20?8:0)}}
+ if(beine>0)for(const k of[-1,1]){tube([[k*60,150],[k*(60+110*beine),300]],36,'#8D87B8');tube([[k*(60+110*beine)-45,318],[k*(60+110*beine)+45,318]],30,'#6A6399')}
+ for(const k of[-42,0,42]){g.beginPath();g.moveTo(k-14,255);g.lineTo(k+14,255);g.lineTo(k+24,292);g.lineTo(k-24,292);g.closePath();fs('#6A6399',7)}
+ if(typ==='schiff'){for(const k of[-1,1]){const c=k>0?'#3B3561':'#AEB6D0';g.beginPath();g.moveTo(k*80,-205);g.lineTo(k*138,-160);g.lineTo(k*138,-100);g.lineTo(k*80,-95);g.closePath();fs(c,9);g.beginPath();g.moveTo(k*85,90);g.lineTo(k*172,165);g.lineTo(k*172,255);g.lineTo(k*85,255);g.closePath();fs(c,9)}}
+ else for(const k of[-1,1]){rr(k>0?85:-165,-215,80,46,8);fs('#8D87B8',9)}
+ g.beginPath();if(typ==='schiff'){g.moveTo(-92,262);g.lineTo(-92,-140);g.bezierCurveTo(-90,-250,-45,-320,0,-345);g.bezierCurveTo(45,-320,90,-250,92,-140);g.lineTo(92,262)}else{g.moveTo(-92,262);g.lineTo(-92,-262);g.lineTo(92,-262);g.lineTo(92,262)}g.closePath();fs('#E6EAF5',0);
+ g.save();g.clip();if(typ==='schiff'){g.fillStyle='#3B3561';g.fillRect(46,-400,80,700)}g.fillStyle='#C3CADF';for(const q of[0,90,180])g.fillRect(-92,q,typ==='schiff'?138:184,6);g.fillStyle='rgba(255,255,255,.8)';g.fillRect(-74,-150,14,380);g.restore();fs(0,11);
+ if(halt>0)for(const k of[-1,1])at(k*92,-42,[halt,halt],0,()=>{rr(k>0?-10:-52,-20,62,40,10);fs(YEL,9)});
+ const ex=typ==='schiff'?-18:0;eyes(ex,-130,36,23,look[0],look[1],blink(t));g.beginPath();if(mood>0){ell(ex,-72,16*mood+4,20*mood+4);fs(INK,5)}else if(mood<0){g.arc(ex,-58,18,PI+.3,-.3);fs(0,8)}else{g.arc(ex,-86,20,.3,PI-.3);fs(0,8)}})}
+// Turm mit Greifarmen, steht hinter der Rakete. zu 0 = Arme weit offen, 1 = geschlossen; ay = Höhe der Schultern über Boden
+function turm(x,ground,s,{zu=0,t=0,look=[0,0],mood=0,vorn=0,ay=420,h=700}={}){at(x,ground,s,0,()=>{
+ if(!vorn){ell(0,6,210,20);g.fillStyle='rgba(31,26,61,.25)';g.fill();
+ rr(-95,-h,190,h,10);fs('#5D5590',0);for(let q=0;q<h-40;q+=95){pts([[-88,-q],[88,-q-95]]);fs(0,13,'#8D87B8');pts([[88,-q],[-88,-q-95]]);fs(0,13,'#8D87B8')}rr(-95,-h,190,h,10);fs(0,12);
+ rr(-140,-h-150,280,175,34);fs(ORG,12);pts([[0,-h-150],[0,-h-205]]);fs(0,11);ell(0,-h-215,17,17);fs(RED,8);
+ eyes(0,-h-75,58,32,look[0],look[1],blink(t));g.beginPath();if(mood>0){ell(0,-h-15,20*mood,18*mood);fs(INK,5)}else{g.arc(0,-h-34,26,.3,PI-.3);fs(0,9)}}
+ else for(const k of[-1,1]){const wv=(1-zu)*Math.sin(t*6+k)*14,E=[k*lerp(330,225,zu),-ay-lerp(60,-10,zu)+wv],P=[k*lerp(400,135,zu),-ay-lerp(230,0,zu)+wv*1.5];tube([[k*105,-ay-10],E,P],46,ORG,11);ell(E[0],E[1],19,19);fs(YEL,8);at(P[0],P[1],1,0,()=>{rr(-38,-34,76,68,16);fs('#FFB07A',10)})}})}
+// Kochtopf, Ursprung = Bodenmitte
+function topf(x,y,s,{t=0,happy=0,look=[0,0]}={}){at(x,y,s,0,()=>{for(let i=0;i<3;i++){const u=cyc(t,i*.5,1.5);g.globalAlpha=Math.sin(u*PI)*.8;ell(-70+i*70+12*Math.sin(u*8),-330-u*130,22+u*16,22+u*16);g.fillStyle=WHITE;g.fill();g.globalAlpha=1}
+ for(const k of[-1,1]){rr(k>0?165:-275,-215,110,52,22);fs(YEL,11)}
+ g.beginPath();g.moveTo(-190,-265);g.lineTo(190,-265);g.lineTo(180,-50);g.quadraticCurveTo(170,0,120,0);g.lineTo(-120,0);g.quadraticCurveTo(-170,0,-180,-50);g.closePath();fs(RED,12);rr(-205,-290,410,44,20);fs('#FF7B70',11);
+ eyes(0,-155,62,30,look[0],look[1],blink(t));g.beginPath();g.arc(0,-105,30,.3,PI-.3);if(happy){g.closePath();fs(WHITE,8)}else fs(0,9)})}
+// Kalenderblatt mit Kopfzeile und großer Zahl, Mitte = Ursprung
+function blatt(x,y,s,kopf,zahl,{r=0,col=RED,bgc=WHITE,zc=INK}={}){if(s<=0)return;at(x,y,s,r,()=>{rr(-120,-130,240,265,24);fs(bgc,0);g.save();g.clip();g.fillStyle=col;g.fillRect(-120,-130,240,82);g.restore();fs(0,11);for(const k of[-60,60]){pts([[k,-150],[k,-112]]);fs(0,16);}text(kopf,0,-86,46,WHITE);text(zahl,0,48,zahl.length>2?104:140,zc)})}
+// Jahr als Figur: alt=1 mit Bart und Stock, alt=0 jung mit Partyhut. Ursprung = Boden
+function jahr(x,ground,s,zahl,alt,{t=0,look=[0,0],r=0}={}){at(x,ground,s,r,()=>{ell(0,6,170,18);g.fillStyle='rgba(31,26,61,.22)';g.fill();const c=alt?'#B9A3E3':MINT;
+ for(const k of[-1,1]){tube([[k*60,-70],[k*62,-12]],30,c);ell(k*72,-10,44,22);fs(INK,0)}
+ if(alt)tube([[205,-250],[205,-5]],16,'#A8692F',8);
+ rr(-160,-520,320,460,60);fs(c,12);
+ if(alt)tube([[150,-290],[205,-245]],28,c,10);else tube([[-150,-290],[-215,-370+18*Math.sin(t*8)]],28,c,10);
+ eyes(0,-395,62,34,look[0],look[1],blink(t));
+ if(alt){for(const k of[-1,1]){pts([[k*30,-458],[k*95,-446]]);fs(0,22,INK);pts([[k*30,-458],[k*95,-446]]);fs(0,12,WHITE)}g.beginPath();g.moveTo(-110,-330);g.bezierCurveTo(-60,-365,60,-365,110,-330);g.bezierCurveTo(120,-240,40,-225,0,-170);g.bezierCurveTo(-40,-225,-120,-240,-110,-330);fs(WHITE,10);g.beginPath();g.arc(0,-318,20,.2,PI-.2);fs(0,8)}
+ else{g.beginPath();g.arc(0,-335,30,.1,PI-.1);g.closePath();fs(RED,9);g.beginPath();g.moveTo(-70,-515);g.lineTo(0,-660);g.lineTo(70,-515);g.closePath();fs(YEL,11);ell(0,-665,22,22);fs(RED,8)}
+ text(zahl,0,-120,96,INK)})}
+// Fachwerkstadt mit Mauer, Ursprung = Bodenmitte, Breite etwa 300
+function stadt(x,ground,s,dach=RED,t=0){at(x,ground,s,0,()=>{for(const[q,h,w]of[[-85,200,110],[80,230,115],[0,300,100]]){rr(q-w/2,-h,w,h,4);fs(CREAM,10);pts([[q-w/2,-h+60],[q+w/2,-h+60]]);fs(0,8,'#8A5A34');pts([[q-w/2,-h+60],[q+w/2,-h+130]]);fs(0,8,'#8A5A34');g.beginPath();g.moveTo(q-w/2-18,-h);g.lineTo(q,-h-95);g.lineTo(q+w/2+18,-h);g.closePath();fs(dach,10);rr(q-13,-h+14,26,34,5);fs(YEL,6)}
+ rr(-160,-105,320,105,4);fs('#B8B0CC',11);for(let i=0;i<5;i++){rr(-160+i*68,-135,46,36,4);fs('#B8B0CC',9)}g.beginPath();g.moveTo(-36,0);g.lineTo(-36,-48);g.arc(0,-48,36,PI,0);g.lineTo(36,0);g.closePath();fs('#6B4226',9)})}
+// Wanderer im Mittelalter, Blick nach rechts, Ursprung = Boden
+function wanderer(x,ground,s,t,{geh=1,mood=0,look=[1,0],dir=1}={}){const w=Math.sin(t*9)*geh;at(x,ground-Math.abs(w)*10,[s*dir,s],0,()=>{ell(0,8,110,14);g.fillStyle='rgba(31,26,61,.22)';g.fill();
+ for(const k of[-1,1]){tube([[k*14,-120],[k*18+k*w*48,-14]],30,'#7A5AC8');tube([[k*18+k*w*48,-8],[k*18+k*w*48+34,-8]],24,'#6B4226')}
+ tube([[-60,-250],[-135,-400]],14,'#A8692F',8);ell(-140,-405,52,46);fs(RED,10);
+ g.beginPath();g.moveTo(-50,-290);g.lineTo(50,-290);g.lineTo(82,-95);g.lineTo(-82,-95);g.closePath();fs('#4DBB62',11);tube([[-70,-160],[70,-160]],8,'#6B4226',7);
+ tube([[30,-260],[82,-200],[120,-235+w*12]],26,'#4DBB62');ell(122,-238+w*12,19,19);fs(SKIN,8);
+ ell(0,-355,68,70);fs(SKIN,11);eyes(16,-358,26,19,look[0],look[1],blink(t));g.beginPath();if(mood>0){ell(18,-316,13,16);fs(INK,5)}else{g.arc(18,-325,16,.3,PI-.3);fs(0,7)}
+ g.beginPath();g.moveTo(-82,-385);g.quadraticCurveTo(-60,-480,30,-440);g.lineTo(105,-385);g.closePath();fs('#C2452F',10);g.beginPath();g.moveTo(-50,-430);g.quadraticCurveTo(-120,-520,-150,-470);g.quadraticCurveTo(-110,-440,-50,-430);fs(YEL,8)})}

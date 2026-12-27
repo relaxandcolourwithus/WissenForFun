@@ -2,7 +2,6 @@ let T,S;const EV=[];
 async function setup(){T=await(await fetch('folgen/gabelapfel/timing.json')).json();S=T.map(x=>x.start);
  captions(T,[['Tick Tock','TikTok'],['U S A','USA'],['Neunzehnhundertdreiundsiebzig','1973'],['Plastikgabeln.','Plastikgabeln.']]);
  SC=[{a:0,f:hook},{a:S[2]-.2,f:trend},{a:S[5]-.25,f:schule},{a:S[6]-.25,f:warum},{a:S[10]-.2,f:lab},{a:S[13]-.2,f:graph},{a:S[15]-.25,f:sehne},{a:S[18]-.25,f:du},{a:S[21]-.2,f:ende}]}
-const cyc=(t,a,P)=>(((t-a)%P)+P)%P/P;
 function strahlen(c,t){g.save();g.translate(540,820);g.rotate(t*.06);g.fillStyle=c;for(let i=0;i<14;i++){g.rotate(PI/7);g.beginPath();g.moveTo(0,0);g.lineTo(1500,-150);g.lineTo(1500,150);g.fill()}g.restore()}
 function hook(t){bg(YEL);strahlen('#FFD15A',t);boden(1190,'#F2A516');const m=io(pr(t,S[1]-.05,.45));
  text('Warum springt',540,225,122,INK);text('dieser Apfel?',540,352,122,RED);
