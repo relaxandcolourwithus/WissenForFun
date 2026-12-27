@@ -1,4 +1,4 @@
-# Serien (18-Uhr-Video, ein Teil pro Tag)
+# Serien (15-Uhr-Video, ein Teil pro Tag)
 Fakten jedes Teils vor dem Bauen prüfen. Trägt ein Teil nicht, durch einen besseren zum selben Oberthema ersetzen. Status nach dem Bauen eintragen: gebaut am / gepostet am.
 Gibt der Nutzer einen Teil nicht frei, den Teil am nächsten Tag erneut anbieten und die Serie verschieben.
 
