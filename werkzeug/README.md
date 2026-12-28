@@ -8,9 +8,15 @@ Hochkant-Erklärvideos (1080x1920, 30 fps, etwa 25-40 s) mit deutscher Erzählst
    - `script.json`: Liste aus `[Szene, Satz, Pause danach in s]`. Zahlen und Abkürzungen so schreiben, wie man sie spricht ("Tick Tock", "U S A", "Neunzehnhundertdreiundsiebzig").
    - `scenes.js`: `setup()` lädt timing.json (Pfad anpassen!), ruft `captions(T, [[gesprochen, geschrieben], ...])` auf und füllt `SC` mit `{a: Startzeit, f: Zeichenfunktion(t)}`. `S[i]` ist die Startzeit von Satz i; Bewegungen immer daran festmachen.
    - `sfx.json`: Geräusche. Zeit als Zahl oder "Satznummer+Sekunden".
-3. `python3 voice.py <name>` (Stimme und timing.json)
+3. `python3 voice.py <name> 2` oder `4` (Stimme und timing.json), siehe Stimmen
 4. `python3 render.py <name> stills 0 3 8 ...` und die Bilder ansehen
 5. `python3 render.py <name> video`, dann `python3 mix.py <name>` ergibt `folgen/<name>/fertig.mp4`
+
+## Stimmen (Wunsch des Nutzers vom 28.12.2026)
+- Stimme 2 (männlich, lebhaft) und Stimme 4 (weiblich, lebhaft) von Video zu Video abwechseln. Zuletzt benutzt: siehe Themenliste, dort immer die Stimme dazuschreiben. Die alte Stimme Thorsten nicht mehr nehmen.
+- Modell ist Supertonic 3. Letzte Zeile jeder Beschreibung: "Stimme: Supertonic (KI)".
+- Aussprache prüfen: Einzelne Wörter können verrutschen ("der Papst" klang laut Spracherkennung wie "der Pups"). Jeden Satz mit einer Spracherkennung gegenlesen (z. B. sherpa-onnx-whisper-small aus den asr-models von k2-fsa/sherpa-onnx, language='de') und auffällige Sätze umformulieren.
+- Mit neuer Stimme verschieben sich Satzlängen: feste Zeiten in scenes.js und sfx.json prüfen, vor allem bei zwei Sätzen in einem Eintrag.
 
 ## Bausteine in lib.js
 tube, ell, rr, pts, fs (Form mit Kontur), text, tag (Schild), arrow, eyes, hand, bein, kaenguru, gabelapfel, frag (Maskottchen Fragezeichen, m=1 Ausrufezeichen), pop/io/out/pr (Bewegung), bg, boden.
@@ -42,5 +48,5 @@ Seit 28.12.2026 auch: springer (Blick von unten, v=0 parallel bis 1 V-Stil), spr
 - 2026-12-27 zwischen-den-jahren: Kalender-Chaos 1/3, verschiedene Neujahrstage im Mittelalter, Festlegung 1691
 - 2026-12-27 leuchtstaebe: Wer steuert Konzert-Leuchtstäbe? (BTS in Jakarta), Sitzplatz per App, Bildpunkte, Handydisplay
 - 2026-12-28 v-stil: Warum Skispringer im V springen (Vierschanzentournee), Zufall im Training, Punktabzug, Auftrieb
-- 2026-12-28 zehn-tage: Kalender-Chaos 2/3, Oktober 1582, elf Minuten pro Jahr, evangelische Länder erst 1700
-- 2026-12-28 schneestille: Warum Schnee so still macht, 90 % Luft, Schall in Hohlräumen, harter Schnee wirft Schall zurück
+- 2026-12-28 zehn-tage: Kalender-Chaos 2/3, Oktober 1582, elf Minuten pro Jahr, evangelische Länder erst 1700 (Stimme 2)
+- 2026-12-28 schneestille: Warum Schnee so still macht, 90 % Luft, Schall in Hohlräumen, harter Schnee wirft Schall zurück (Stimme 4)
