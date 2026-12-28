@@ -17,6 +17,8 @@ tube, ell, rr, pts, fs (Form mit Kontur), text, tag (Schild), arrow, eyes, hand,
 
 Seit 27.12.2026 auch: strahlen, sterne, wolke, konfetti, cyc (Wiederholung), rakete, turm (Greifarme), topf, blatt (Kalenderblatt), jahr (Jahresfigur alt/neu), stadt, wanderer, stern, leuchtstab, fan, menge (Lichterränge).
 
+Seit 28.12.2026 auch: springer (Blick von unten, v=0 parallel bis 1 V-Stil), springerSeite, berge, schneefall, kraehe, pokal, richter, schere, uhr, mitra, kristall, haus, laterne, ton (Schall als Figur).
+
 ## Länge und Tempo
 - Ziel 30-35 s, höchstens 40 s (etwa 65-90 Wörter, 8-12 Sätze). Genau EINE Idee pro Video. Die Vorlage gabelapfel ist mit 67 s zu lang; nur Technik und Stil übernehmen.
 - Sekunde 0-2: verblüffender Satz oder Frage, Bild schon in Bewegung, Titel sichtbar. Keine Begrüßung, kein Anlauf.
@@ -39,3 +41,6 @@ Seit 27.12.2026 auch: strahlen, sterne, wolke, konfetti, cyc (Wiederholung), rak
 - 2026-12-27 turmfang: Wie ein Turm Raketen fängt (Starship-Doppelfang 22.12.2026), Bauchlage, Haltepunkte, keine Landebeine
 - 2026-12-27 zwischen-den-jahren: Kalender-Chaos 1/3, verschiedene Neujahrstage im Mittelalter, Festlegung 1691
 - 2026-12-27 leuchtstaebe: Wer steuert Konzert-Leuchtstäbe? (BTS in Jakarta), Sitzplatz per App, Bildpunkte, Handydisplay
+- 2026-12-28 v-stil: Warum Skispringer im V springen (Vierschanzentournee), Zufall im Training, Punktabzug, Auftrieb
+- 2026-12-28 zehn-tage: Kalender-Chaos 2/3, Oktober 1582, elf Minuten pro Jahr, evangelische Länder erst 1700
+- 2026-12-28 schneestille: Warum Schnee so still macht, 90 % Luft, Schall in Hohlräumen, harter Schnee wirft Schall zurück

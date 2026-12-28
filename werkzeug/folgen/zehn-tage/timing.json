@@ -1,0 +1,62 @@
+[
+{
+"scene": "hook",
+"text": "Du schläfst ein, und morgen ist in elf Tagen.",
+"start": 0.25,
+"end": 2.905
+},
+{
+"scene": "hook",
+"text": "Genau das ist wirklich passiert!",
+"start": 3.055,
+"end": 4.568
+},
+{
+"scene": "nacht",
+"text": "In Rom folgte fünfzehnhundertzweiundachtzig auf den vierten Oktober direkt der fünfzehnte.",
+"start": 4.818,
+"end": 9.698
+},
+{
+"scene": "weg",
+"text": "Zehn Tage, einfach gestrichen. Aber warum?",
+"start": 9.898,
+"end": 12.59
+},
+{
+"scene": "uhr",
+"text": "Das Kalenderjahr war elf Minuten zu lang.",
+"start": 12.84,
+"end": 14.796
+},
+{
+"scene": "rutsch",
+"text": "Klingt winzig. Aber nach Jahrhunderten kam der Frühling zehn Tage zu früh.",
+"start": 14.996,
+"end": 18.79
+},
+{
+"scene": "papst",
+"text": "Also ließ der Papst die Tage überspringen.",
+"start": 19.04,
+"end": 21.089
+},
+{
+"scene": "laender",
+"text": "Viele evangelische Länder machten erst siebzehnhundert mit.",
+"start": 21.339,
+"end": 24.177
+},
+{
+"scene": "laender",
+"text": "So lange galten in Deutschland zwei Daten gleichzeitig!",
+"start": 24.327,
+"end": 27.153
+},
+{
+"scene": "ende",
+"text": "Und warum beginnt das Jahr überhaupt im Januar? Das kommt in Teil drei.",
+"start": 27.503,
+"end": 31.329
+}
+]

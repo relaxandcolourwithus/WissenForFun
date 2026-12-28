@@ -1,0 +1,68 @@
+[
+{
+"scene": "hook",
+"text": "Dieser Sprung galt mal als richtig hässlich.",
+"start": 0.25,
+"end": 2.254
+},
+{
+"scene": "hook",
+"text": "Heute macht ihn jeder! Aber warum springen alle im Vau?",
+"start": 2.404,
+"end": 5.083
+},
+{
+"scene": "news",
+"text": "Gerade startet in Oberstdorf die Vierschanzentournee.",
+"start": 5.383,
+"end": 7.789
+},
+{
+"scene": "frueher",
+"text": "Früher hielt man dabei die Skier schön parallel.",
+"start": 8.039,
+"end": 10.289
+},
+{
+"scene": "zufall",
+"text": "Dann verpatzt ein junger Schwede im Training einen Sprung.",
+"start": 10.539,
+"end": 13.253
+},
+{
+"scene": "zufall",
+"text": "Seine Skier klappen auseinander. Und er fliegt zwanzig Meter weiter!",
+"start": 13.403,
+"end": 16.863
+},
+{
+"scene": "spott",
+"text": "Andere verspotten ihn als Krähenhüpfer. Die Richter ziehen Punkte ab.",
+"start": 17.163,
+"end": 20.381
+},
+{
+"scene": "sieg",
+"text": "Trotzdem gewinnt er den Gesamtweltcup.",
+"start": 20.681,
+"end": 22.65
+},
+{
+"scene": "trick",
+"text": "Der Trick: Beim Vau liegt der Körper nicht mehr über den Skiern, sondern dazwischen.",
+"start": 23.05,
+"end": 27.031
+},
+{
+"scene": "trick",
+"text": "So drückt viel mehr Luft von unten.",
+"start": 27.231,
+"end": 29.018
+},
+{
+"scene": "ende",
+"text": "Manchmal ist ein Fehler eben die bessere Idee.",
+"start": 29.368,
+"end": 31.403
+}
+]

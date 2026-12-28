@@ -1,0 +1,62 @@
+[
+{
+"scene": "hook",
+"text": "Hörst du das? Nichts!",
+"start": 0.25,
+"end": 1.439
+},
+{
+"scene": "hook",
+"text": "Warum wird es so still, wenn es schneit?",
+"start": 1.689,
+"end": 3.432
+},
+{
+"scene": "news",
+"text": "Rund um Silvester könnte es mancherorts wieder so weit sein.",
+"start": 3.732,
+"end": 6.682
+},
+{
+"scene": "flocke",
+"text": "Schau dir eine Schneeflocke an. Sie besteht zu rund neunzig Prozent aus Luft!",
+"start": 6.932,
+"end": 10.934
+},
+{
+"scene": "hoehlen",
+"text": "Am Boden verhaken sich die kleinen Sterne. Dazwischen bleiben winzige Höhlen.",
+"start": 11.234,
+"end": 15.081
+},
+{
+"scene": "schall",
+"text": "Kommt jetzt ein Geräusch, kriecht es hinein und findet kaum wieder heraus.",
+"start": 15.331,
+"end": 18.905
+},
+{
+"scene": "studio",
+"text": "Genau so arbeitet Schaumstoff an der Wand im Tonstudio.",
+"start": 19.255,
+"end": 22.033
+},
+{
+"scene": "zenti",
+"text": "Schon ein paar Zentimeter Neuschnee können mehr als die Hälfte vom Schall schlucken.",
+"start": 22.283,
+"end": 26.086
+},
+{
+"scene": "eis",
+"text": "Aber wehe, der Schnee friert hart! Dann prallt viel Schall einfach ab.",
+"start": 26.436,
+"end": 30.009
+},
+{
+"scene": "ende",
+"text": "Frischer Schnee macht deine Straße also zum Tonstudio.",
+"start": 30.359,
+"end": 32.907
+}
+]
