@@ -35,6 +35,17 @@ Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den
 - Mindestens alle 3 s etwas Neues im Bild. Pausen zwischen Sätzen 0.1-0.25 s, nur vor der Pointe länger.
 - Auflösung erst im letzten Drittel, Schluss höchstens 2 s.
 
+## Spannung (Wunsch des Nutzers vom 29.12.2026, gilt für alle Videos ab 30.12.2026)
+- Vor dem Drehbuch drei verschiedene Einstiege schreiben und den stärksten nehmen. Prüffrage: Will man nach diesem einen Satz unbedingt wissen, wie es ausgeht?
+- Eine Figur will etwas, und es steht etwas auf dem Spiel (Tor oder daneben, geschafft oder gescheitert). Nicht nur erklären, sondern erleben lassen.
+- Die Frage vom Anfang bleibt offen bis ins letzte Drittel. Nichts davon vorher verraten, auch nicht auf Schildern oder im Titel.
+- Um die Mitte (Sekunde 8 bis 12) eine Wendung: eine naheliegende Erklärung, die falsch ist, oder ein "Aber dann ...". Falsches nur zeigen, wenn es sofort klar als falsch aufgelöst wird.
+- Jeder Satz muss den nächsten nötig machen. Sätze, die man streichen kann, streichen.
+- Bild: Nahaufnahme und Weite wechseln, Zeitlupe oder kurzer Stillstand vor der Pointe, Figuren mit deutlichen Gefühlen. Kein Flackern, keine Reizüberflutung.
+- Ton: vor der Pointe kurz still werden, dann Geräusch und Auflösung zusammen.
+- Spannung nie durch Übertreibung: Fakten bleiben belegt, keine falschen Versprechen im Einstieg.
+- Vor dem Rendern das Drehbuch einmal aus Sicht eines ungeduldigen Zuschauers lesen: An welcher Stelle würde er wegwischen? Diese Stelle ändern.
+
 ## Serien
 - Plan und Stand stehen in `serien.md`, Suchwünsche der Zuschauer in `nachfrage.md`.
 - `serie(name, i, n)` zeichnet das Abzeichen in jeder Szene, `teaser.next = 2; teaser(t, a, 'Frage?')` die Vorschau am Schluss. Mit Abzeichen beginnt der Titel erst bei y=250.
