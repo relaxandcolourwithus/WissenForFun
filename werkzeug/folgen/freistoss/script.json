@@ -1,0 +1,11 @@
+[
+["hook","Der Ball geht weit am Tor vorbei!",0.15],
+["hook","Von wegen! Er macht eine Kurve und ist drin!",0.25],
+["frage","Aber wie kann ein Fußball um die Kurve fliegen?",0.25],
+["fuss","Der Trick passiert am Fuß. Er trifft den Ball nicht in der Mitte, sondern etwas daneben.",0.2],
+["dreh","Dadurch dreht sich der Ball, bis zu zehnmal pro Sekunde!",0.25],
+["luft","Beim Drehen nimmt er die Luft mit. Auf einer Seite strömt sie schneller, auf der anderen langsamer.",0.25],
+["druck","Und dieser Unterschied drückt den Ball zur Seite!",0.2],
+["meter","Auf dreißig Metern macht das bis zu vier Meter aus.",0.3],
+["ende","Das ist der Magnus-Effekt. Probier ihn selbst aus, mit einem Strandball und viel Drehung!",1.0]
+]

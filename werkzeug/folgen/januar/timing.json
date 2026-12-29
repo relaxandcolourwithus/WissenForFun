@@ -1,0 +1,62 @@
+[
+{
+"scene": "hook",
+"text": "Warum feiern wir Neujahr mitten im Winter?",
+"start": 0.25,
+"end": 2.239
+},
+{
+"scene": "hook",
+"text": "Daran ist wohl ein Krieg schuld!",
+"start": 2.389,
+"end": 3.781
+},
+{
+"scene": "maerz",
+"text": "Bei den Römern begann das Jahr vermutlich zuerst im März.",
+"start": 4.031,
+"end": 6.933
+},
+{
+"scene": "zahl",
+"text": "Das hörst du noch heute: September kommt vom Wort für sieben, Dezember von zehn!",
+"start": 7.133,
+"end": 11.595
+},
+{
+"scene": "konsul",
+"text": "Auch die Chefs von Rom, genannt Konsuln, fingen im März an.",
+"start": 11.845,
+"end": 14.937
+},
+{
+"scene": "krieg",
+"text": "Dann brach in Spanien ein Aufstand los. Aber der neue Feldherr durfte noch nicht ran!",
+"start": 15.137,
+"end": 19.839
+},
+{
+"scene": "senat",
+"text": "Also zog der Senat den Termin einfach vor, auf den ersten Januar.",
+"start": 20.089,
+"end": 23.57
+},
+{
+"scene": "pech",
+"text": "Genützt hat es wenig. Er verlor trotzdem eine große Schlacht.",
+"start": 23.82,
+"end": 27.378
+},
+{
+"scene": "streit",
+"text": "Ob damit auch das Jahr selbst verlegt wurde, ist unter Forschern umstritten.",
+"start": 27.628,
+"end": 31.549
+},
+{
+"scene": "ende",
+"text": "Aber vielleicht feierst du an Silvester einen alten Marschbefehl!",
+"start": 31.849,
+"end": 35.13
+}
+]

@@ -15,7 +15,7 @@ Hochkant-Erklärvideos (1080x1920, 30 fps, etwa 25-40 s) mit deutscher Erzählst
 ## Stimmen (Wunsch des Nutzers vom 28.12.2026)
 - Stimme 2 (männlich, lebhaft) und Stimme 4 (weiblich, lebhaft) von Video zu Video abwechseln. Zuletzt benutzt: siehe Themenliste, dort immer die Stimme dazuschreiben. Die alte Stimme Thorsten nicht mehr nehmen.
 - Modell ist Supertonic 3. Letzte Zeile jeder Beschreibung: "Stimme: Supertonic (KI)".
-- Aussprache prüfen: Einzelne Wörter können verrutschen ("der Papst" klang laut Spracherkennung wie "der Pups"). Jeden Satz mit einer Spracherkennung gegenlesen (z. B. sherpa-onnx-whisper-small aus den asr-models von k2-fsa/sherpa-onnx, language='de') und auffällige Sätze umformulieren.
+- Aussprache prüfen: Einzelne Wörter können verrutschen ("der Papst" klang laut Spracherkennung wie "der Pups"). Jeden Satz mit einer Spracherkennung gegenlesen (z. B. sherpa-onnx-whisper-small aus den asr-models von k2-fsa/sherpa-onnx, language='de') und auffällige Sätze umformulieren. "Freistoß" und "Wasserball" klangen undeutlich, "Fußball" und "Strandball" gehen.
 - Mit neuer Stimme verschieben sich Satzlängen: feste Zeiten in scenes.js und sfx.json prüfen, vor allem bei zwei Sätzen in einem Eintrag.
 
 ## Bausteine in lib.js
@@ -24,6 +24,8 @@ tube, ell, rr, pts, fs (Form mit Kontur), text, tag (Schild), arrow, eyes, hand,
 Seit 27.12.2026 auch: strahlen, sterne, wolke, konfetti, cyc (Wiederholung), rakete, turm (Greifarme), topf, blatt (Kalenderblatt), jahr (Jahresfigur alt/neu), stadt, wanderer, stern, leuchtstab, fan, menge (Lichterränge).
 
 Seit 28.12.2026 auch: springer (Blick von unten, v=0 parallel bis 1 V-Stil), springerSeite, berge, schneefall, kraehe, pokal, richter, schere, uhr, mitra, kristall, haus, laterne, ton (Schall als Figur).
+
+Seit 29.12.2026 auch: fussball (strand=1 Strandball), tor, kicker (Mensch von vorn oder hinten), schuh (von oben), rasen, tempel, legionaer, konsul, blume, feuerwerk, kerze, loeffel, klecks (form 0 Klecks, 1 Herz, 2 Kartoffel), schale, packung.
 
 ## Länge und Tempo
 - Ziel 30-35 s, höchstens 40 s (etwa 65-90 Wörter, 8-12 Sätze). Genau EINE Idee pro Video. Die Vorlage gabelapfel ist mit 67 s zu lang; nur Technik und Stil übernehmen.
@@ -50,3 +52,6 @@ Seit 28.12.2026 auch: springer (Blick von unten, v=0 parallel bis 1 V-Stil), spr
 - 2026-12-28 v-stil: Warum Skispringer im V springen (Vierschanzentournee), Zufall im Training, Punktabzug, Auftrieb
 - 2026-12-28 zehn-tage: Kalender-Chaos 2/3, Oktober 1582, elf Minuten pro Jahr, evangelische Länder erst 1700 (Stimme 2)
 - 2026-12-28 schneestille: Warum Schnee so still macht, 90 % Luft, Schall in Hohlräumen, harter Schnee wirft Schall zurück (Stimme 4)
+- 2026-12-29 freistoss: Warum ein Freistoß um die Kurve fliegt, Magnus-Effekt, bis 10 Drehungen pro Sekunde, bis 4 m auf 30 m (Stimme 2)
+- 2026-12-29 januar: Kalender-Chaos 3/3, Römer, März als erster Monat, Konsuln ab 153 v. Chr. am 1. Januar, umstritten (Stimme 4)
+- 2026-12-29 bleigiessen: Warum es kein Bleigießen mehr gibt, 71 % Blei im Test, Grenze 0,3 %, Wachsgießen (Stimme 2)

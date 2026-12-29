@@ -1,0 +1,62 @@
+[
+{
+"scene": "hook",
+"text": "Bleigießen an Silvester? Das kannst du nicht mehr kaufen!",
+"start": 0.25,
+"end": 3.042
+},
+{
+"scene": "hook",
+"text": "Aber warum eigentlich?",
+"start": 3.192,
+"end": 4.227
+},
+{
+"scene": "schmelz",
+"text": "Blei schmilzt schon über einer Kerze. Deshalb war der Brauch so einfach.",
+"start": 4.477,
+"end": 8.126
+},
+{
+"scene": "gift",
+"text": "Doch Blei ist giftig! Es kann als Dampf in die Luft gehen und an den Fingern kleben.",
+"start": 8.326,
+"end": 13.215
+},
+{
+"scene": "test",
+"text": "In einem alten Set fanden Tester einundsiebzig Prozent Blei.",
+"start": 13.465,
+"end": 16.394
+},
+{
+"scene": "grenz",
+"text": "Seit zweitausendachtzehn liegt die Grenze in der E U bei null Komma drei Prozent.",
+"start": 16.594,
+"end": 21.441
+},
+{
+"scene": "grenz",
+"text": "Das war also mehr als zweihundertmal zu viel!",
+"start": 21.641,
+"end": 23.812
+},
+{
+"scene": "wachs",
+"text": "Die Lösung steht schon auf dem Tisch: Kerzenwachs!",
+"start": 24.112,
+"end": 26.584
+},
+{
+"scene": "wachs2",
+"text": "Schmelzen, ins kalte Wasser gießen, fertig. Kinder bitte nur mit Erwachsenen.",
+"start": 26.784,
+"end": 31.001
+},
+{
+"scene": "ende",
+"text": "Und, was siehst du? Ein Herz oder eine Kartoffel?",
+"start": 31.251,
+"end": 33.789
+}
+]

@@ -1,0 +1,12 @@
+[
+["hook","Bleigießen an Silvester? Das kannst du nicht mehr kaufen!",0.15],
+["hook","Aber warum eigentlich?",0.25],
+["schmelz","Blei schmilzt schon über einer Kerze. Deshalb war der Brauch so einfach.",0.2],
+["gift","Doch Blei ist giftig! Es kann als Dampf in die Luft gehen und an den Fingern kleben.",0.25],
+["test","In einem alten Set fanden Tester einundsiebzig Prozent Blei.",0.2],
+["grenz","Seit zweitausendachtzehn liegt die Grenze in der E U bei null Komma drei Prozent.",0.2],
+["grenz","Das war also mehr als zweihundertmal zu viel!",0.3],
+["wachs","Die Lösung steht schon auf dem Tisch: Kerzenwachs!",0.2],
+["wachs2","Schmelzen, ins kalte Wasser gießen, fertig. Kinder bitte nur mit Erwachsenen.",0.25],
+["ende","Und, was siehst du? Ein Herz oder eine Kartoffel?",1.0]
+]

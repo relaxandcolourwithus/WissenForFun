@@ -1,0 +1,56 @@
+[
+{
+"scene": "hook",
+"text": "Der Ball geht weit am Tor vorbei!",
+"start": 0.25,
+"end": 1.716
+},
+{
+"scene": "hook",
+"text": "Von wegen! Er macht eine Kurve und ist drin!",
+"start": 1.866,
+"end": 4.499
+},
+{
+"scene": "frage",
+"text": "Aber wie kann ein Fußball um die Kurve fliegen?",
+"start": 4.749,
+"end": 6.829
+},
+{
+"scene": "fuss",
+"text": "Der Trick passiert am Fuß. Er trifft den Ball nicht in der Mitte, sondern etwas daneben.",
+"start": 7.079,
+"end": 12.284
+},
+{
+"scene": "dreh",
+"text": "Dadurch dreht sich der Ball, bis zu zehnmal pro Sekunde!",
+"start": 12.484,
+"end": 15.13
+},
+{
+"scene": "luft",
+"text": "Beim Drehen nimmt er die Luft mit. Auf einer Seite strömt sie schneller, auf der anderen langsamer.",
+"start": 15.38,
+"end": 20.654
+},
+{
+"scene": "druck",
+"text": "Und dieser Unterschied drückt den Ball zur Seite!",
+"start": 20.904,
+"end": 23.277
+},
+{
+"scene": "meter",
+"text": "Auf dreißig Metern macht das bis zu vier Meter aus.",
+"start": 23.477,
+"end": 25.952
+},
+{
+"scene": "ende",
+"text": "Das ist der Magnus-Effekt. Probier ihn selbst aus, mit einem Strandball und viel Drehung!",
+"start": 26.252,
+"end": 31.22
+}
+]
