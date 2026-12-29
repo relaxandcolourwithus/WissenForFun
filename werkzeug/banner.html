@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta charset=utf-8><body style="margin:0"><script src="lib.js"></script><script>
+// YouTube-Banner 2560x1440. Sicherer Bereich (Handy) x 507-2053, y 508-932; Computer zeigt den Streifen y 508-932 in voller Breite
+(async()=>{const f=new FontFace('BG','url(font.woff2)',{weight:'800'});await f.load();document.fonts.add(f);cv.width=2560;cv.height=1440;const t=.4;
+g.fillStyle='#5B7CFA';g.fillRect(0,0,2560,1440);g.save();g.translate(1280,720);g.fillStyle='#6A89FF';for(let i=0;i<14;i++){g.rotate(PI/7);g.beginPath();g.moveTo(0,0);g.lineTo(2400,-250);g.lineTo(2400,250);g.fill()}g.restore();
+// Deko nur für Fernseher (oben und unten)
+wolke(420,230,1.5);wolke(2130,260,1.6);for(const[x,y,r,c]of[[900,180,60,YEL],[1650,200,50,'#FF9ECF'],[1280,110,40,WHITE],[150,420,40,YEL],[2430,440,45,WHITE]])stern(x,y,r,c,.3);
+g.fillStyle='#3F55C4';g.fillRect(0,1010,2560,430);g.fillStyle=INK;g.fillRect(0,1004,2560,12);for(let i=0;i<9;i++)blume(180+i*275,1330,.8,i,['#FF9ECF',WHITE,'#C9B8FF'][i%3]);
+// Streifen für Computer: Figuren links und rechts vom sicheren Bereich
+rakete(120,745,.56,.12,{t,look:[1,0]});kerze(345,908,.86,t,{c:'#FF7FA8',look:[1,-.2],h:270});
+legionaer(2210,925,.62,t,{dir:-1,look:[1,0]});fussball(2415,800,100,.3,{ges:1,t,look:[-1,0]});
+// Sicherer Bereich
+frag(615,797,.49,0,{t,look:[1,-.2]});frag(1945,797,.49,1,{t,look:[-1,-.2],happy:1});
+text('WissenForFun',1280,655,178,WHITE,{st:34});tag('Kurze Antworten auf große Fragen',1280,835,50,YEL,INK,1,-.012);
+if(location.hash){g.lineWidth=4;g.strokeStyle='red';g.strokeRect(507,508,1546,423);g.strokeRect(0,508,2560,423)}window.ready=1;document.body.appendChild(cv)})()
+</script>
