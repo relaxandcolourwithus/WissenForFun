@@ -1,6 +1,6 @@
 # Gefragte Themen mit wenigen Videos
-Quelle: TikTok "Creator Search Insights", Filter "Content-Lücke", als Bildschirmfotos vom Nutzer.
-Format: Datum | Suchbegriff | Beliebtheit oder Anstieg | verwendet am
+"Creator Search Insights" mit Filter "Content-Lücke" geht beim Nutzer nicht (30.12.2026): nicht mehr danach fragen. Stattdessen jeden Tag per Websuche häufig gestellte Fragen zu Fan-Themen suchen und die nehmen, zu denen es kaum gute kurze deutsche Videos gibt (Einschätzung, keine gemessene Zahl).
+Format: Datum | Frage | wo gefunden | verwendet am
 
 (noch leer)
 
