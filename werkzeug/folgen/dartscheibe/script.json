@@ -1,0 +1,10 @@
+[
+["hook","Er zielt auf die Zwanzig und trifft die Eins!",0.15],
+["hook","Nächster Versuch: Jetzt ist es die Fünf!",0.2],
+["pech","Hat er einfach nur Pech?",0.2],
+["schau","Schau dir die Nachbarn an! Neben der Neunzehn liegen Drei und Sieben.",0.2],
+["schau2","Neben der Achtzehn liegen Eins und Vier.",0.4],
+["falle","Das ist wohl Absicht! Wer beim Zielen wackelt, wird bestraft.",0.25],
+["tipp","Eine Berechnung zeigt: Wer oft danebenwirft, zielt besser links unter die Mitte.",0.25],
+["ende","Und worauf zielst du zuerst?",0.9]
+]

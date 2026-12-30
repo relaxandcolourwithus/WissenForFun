@@ -1,0 +1,11 @@
+[
+["hook","Diese Rakete soll blau leuchten. Aber sie wird fast weiß!",0.15],
+["frage","Was ging da schief?",0.2],
+["metall","Die Farben kommen von Metallen, die in der Rakete stecken.",0.2],
+["farben","Strontium leuchtet rot, Barium grün.",0.15],
+["salz","Und Natrium, das auch in Speisesalz steckt, leuchtet gelb.",0.2],
+["kupfer","Für Blau braucht man Kupfer. Und das ist eine Diva!",0.4],
+["heiss","Wird die Flamme zu heiß, verblasst das Blau.",0.2],
+["kunst","Deshalb ist kräftiges Blau am Himmel eine echte Kunst.",0.25],
+["ende","Und warum knallt eigentlich der Sektkorken?",1.0]
+]

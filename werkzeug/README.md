@@ -27,6 +27,8 @@ Seit 28.12.2026 auch: springer (Blick von unten, v=0 parallel bis 1 V-Stil), spr
 
 Seit 29.12.2026 auch: fussball (strand=1 Strandball), tor, kicker (Mensch von vorn oder hinten), schuh (von oben), rasen, tempel, legionaer, konsul, blume, feuerwerk, kerze, loeffel, klecks (form 0 Klecks, 1 Herz, 2 Kartoffel), schale, packung.
 
+Seit 30.12.2026 auch: dartscheibe (hi = Felder einfärben, ges=1 fieses Gesicht), dpos (Punkt auf der Scheibe), dart, ziel (Fadenkreuz), brust (Brustbild, mund, mood, lang), mikro, kessel, stimmlippen, tastentreppe, srakete (Silvesterrakete mit Gesicht), funken (großer Funkenball), salz, sekt (Flasche, korken 0..1). In sfx.json gibt es zusätzlich "still": [["Satz+Sekunden", Dauer]], dann schweigt die Musik kurz vor der Pointe.
+
 ## Länge und Tempo
 Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den Videos vom 27. bis 29.12. vergleichen. Den Grafikstil bis dahin nicht ändern.
 - Ziel 20-25 s, höchstens 28 s (etwa 45-65 Wörter, 6-9 Sätze). Genau EINE Idee pro Video. Alle Folgen bis 29.12.2026 sind länger; nur Technik und Stil übernehmen.
@@ -68,3 +70,6 @@ Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den
 - 2026-12-29 freistoss: Warum ein Freistoß um die Kurve fliegt, Magnus-Effekt, bis 10 Drehungen pro Sekunde, bis 4 m auf 30 m (Stimme 2)
 - 2026-12-29 januar: Kalender-Chaos 3/3, Römer, März als erster Monat, Konsuln ab 153 v. Chr. am 1. Januar, umstritten (Stimme 4)
 - 2026-12-29 bleigiessen: Warum es kein Bleigießen mehr gibt, 71 % Blei im Test, Grenze 0,3 %, Wachsgießen (Stimme 2)
+- 2026-12-30 dartscheibe: Warum liegt neben der 20 die 1? (Darts-WM), kleine Zahlen neben großen, Tipp links unter die Mitte (Stimme 4)
+- 2026-12-30 feuerwerksfarben: Silvester-Geheimnisse 1/3, Strontium, Barium, Natrium, Kupfer, warum Blau schwer ist (Stimme 2)
+- 2026-12-30 pfeifregister: Wie singt man so extrem hoch? 9 Opernsängerinnen, 20.000 Bilder pro Sekunde, Stimmlippen klatschen (Stimme 4)

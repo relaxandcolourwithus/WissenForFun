@@ -29,5 +29,7 @@ for t in S['whoosh']:
 for t in S['ding']:
     for i,n in enumerate([72,76,79,84]): add(fx,pluck(hz(n+12),1.2),tm(t)+i*.09,.2)
 env=np.convolve(np.abs(vo),np.ones(6000)/6000,'same'); mu*=.42*(1-.5*np.clip(env/.06,0,1)); e=int(1.0*SR); mu[-e:]*=np.linspace(1,0,e)
+
+for t,d in S.get('still',[]): i=int(tm(t)*SR); n=int(d*SR); r=int(.08*SR); h=np.ones(N); h[i:i+n]=.04; mu*=np.convolve(h,np.ones(r)/r,'same')+(np.arange(N)>N-r)*0
 m=vo*.9+mu+fx*.8; m=np.tanh(m*1.1)/np.tanh(1.1); wavfile.write(D+'/mix.wav',SR,(m/abs(m).max()*.95*32767).astype('int16'))
 if len(sys.argv)<3: subprocess.check_call(['ffmpeg','-y','-loglevel','error','-i',D+'/stumm.mp4','-i',D+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=9','-ar','44100','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',D+'/fertig.mp4'])

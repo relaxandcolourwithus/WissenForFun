@@ -1,0 +1,50 @@
+[
+{
+"scene": "hook",
+"text": "Er zielt auf die Zwanzig und trifft die Eins!",
+"start": 0.25,
+"end": 2.374
+},
+{
+"scene": "hook",
+"text": "Nächster Versuch: Jetzt ist es die Fünf!",
+"start": 2.524,
+"end": 4.688
+},
+{
+"scene": "pech",
+"text": "Hat er einfach nur Pech?",
+"start": 4.888,
+"end": 5.899
+},
+{
+"scene": "schau",
+"text": "Schau dir die Nachbarn an! Neben der Neunzehn liegen Drei und Sieben.",
+"start": 6.099,
+"end": 10.411
+},
+{
+"scene": "schau2",
+"text": "Neben der Achtzehn liegen Eins und Vier.",
+"start": 10.611,
+"end": 12.575
+},
+{
+"scene": "falle",
+"text": "Das ist wohl Absicht! Wer beim Zielen wackelt, wird bestraft.",
+"start": 12.975,
+"end": 16.482
+},
+{
+"scene": "tipp",
+"text": "Eine Berechnung zeigt: Wer oft danebenwirft, zielt besser links unter die Mitte.",
+"start": 16.732,
+"end": 21.0
+},
+{
+"scene": "ende",
+"text": "Und worauf zielst du zuerst?",
+"start": 21.25,
+"end": 22.67
+}
+]

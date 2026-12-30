@@ -1,0 +1,56 @@
+[
+{
+"scene": "hook",
+"text": "Diese Rakete soll blau leuchten. Aber sie wird fast weiß!",
+"start": 0.25,
+"end": 3.515
+},
+{
+"scene": "frage",
+"text": "Was ging da schief?",
+"start": 3.665,
+"end": 4.441
+},
+{
+"scene": "metall",
+"text": "Die Farben kommen von Metallen, die in der Rakete stecken.",
+"start": 4.641,
+"end": 7.323
+},
+{
+"scene": "farben",
+"text": "Strontium leuchtet rot, Barium grün.",
+"start": 7.523,
+"end": 9.45
+},
+{
+"scene": "salz",
+"text": "Und Natrium, das auch in Speisesalz steckt, leuchtet gelb.",
+"start": 9.6,
+"end": 12.823
+},
+{
+"scene": "kupfer",
+"text": "Für Blau braucht man Kupfer. Und das ist eine Diva!",
+"start": 13.023,
+"end": 15.849
+},
+{
+"scene": "heiss",
+"text": "Wird die Flamme zu heiß, verblasst das Blau.",
+"start": 16.249,
+"end": 18.232
+},
+{
+"scene": "kunst",
+"text": "Deshalb ist kräftiges Blau am Himmel eine echte Kunst.",
+"start": 18.432,
+"end": 20.946
+},
+{
+"scene": "ende",
+"text": "Und warum knallt eigentlich der Sektkorken?",
+"start": 21.196,
+"end": 23.044
+}
+]

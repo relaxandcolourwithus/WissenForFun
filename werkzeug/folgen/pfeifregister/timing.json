@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Die Sängerin will den höchsten Ton, aber ihre Stimme kippt weg!",
+"start": 0.25,
+"end": 3.528
+},
+{
+"scene": "frage",
+"text": "Wie kommt ein Mensch bloß so hoch?",
+"start": 3.678,
+"end": 5.164
+},
+{
+"scene": "kessel",
+"text": "Man nennt es Pfeifregister. Pfeift da die Luft, so wie im Teekessel?",
+"start": 5.364,
+"end": 8.882
+},
+{
+"scene": "film",
+"text": "Forscher filmten neun Opernsängerinnen in den Hals, mit zwanzigtausend Bildern pro Sekunde.",
+"start": 9.082,
+"end": 14.177
+},
+{
+"scene": "nix",
+"text": "Überraschung: Da pfeift gar nichts!",
+"start": 14.527,
+"end": 16.086
+},
+{
+"scene": "klatsch",
+"text": "Die Stimmlippen klatschen zusammen, über tausendmal pro Sekunde!",
+"start": 16.286,
+"end": 19.543
+},
+{
+"scene": "ende",
+"text": "Bei welchem Lied schaffst du den hohen Ton nie?",
+"start": 19.793,
+"end": 21.706
+}
+]
