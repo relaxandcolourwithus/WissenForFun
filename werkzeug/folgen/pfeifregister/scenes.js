@@ -5,10 +5,10 @@ function buehne(t,c='#4B2F7F',d='#573A8F'){bg(c);g.fillStyle=d;for(let i=0;i<9;i
 const sing=(x,y,s,t,o={})=>brust(x,y,s,t,{lang:1,haar:HB,shirt:RED,...o});
 function noten(t,x,y,n=5){for(let i=0;i<n;i++){const v=cyc(t,i*.21,1.05);g.globalAlpha=Math.sin(v*PI);at(x+v*260+20*Math.sin(t*6+i),y-v*320+i*14,.8,Math.sin(t*5+i)*.2,()=>{pts([[26,-10],[26,-120],[75,-95]]);fs(0,22);pts([[26,-10],[26,-120],[75,-95]]);fs(0,8,YEL);ell(0,0,32,24,-.3);fs(YEL,9)});g.globalAlpha=1}}
 // Ton klettert Tastentreppe hoch zum Stern
-function hook(t){const k=T[0].start+2.45,n=7,b=98,h=92,X=350,G=1250,fall=pr(t,k,1.0);buehne(t);tastentreppe(X,G,b,h,n);const P=i=>[X+(i+.5)*b,G-(i+1)*h-62],u=cl((t+.35)/(k+.35))*(n-1.35),i=Math.floor(u),f=u-i,A=P(i),B=P(Math.min(n-1,i+1));
+function hook(t){const k=.95,z=k+1.15,neu=t>z,n=7,b=98,h=92,X=350,G=1250,fall=neu?0:pr(t,k,1.0);buehne(t);tastentreppe(X,G,b,h,n);const P=i=>[X+(i+.5)*b,G-(i+1)*h-62],u=neu?cl((t-z)/(S[1]-z+.4))*(n-1.35):lerp(3,n-1.35,cl((t+.1)/(k+.1))),i=Math.floor(u),f=u-i,A=P(i),B=P(Math.min(n-1,i+1));
  const st=[X+6.5*b,G-7*h-190];g.globalAlpha=.3;ell(st[0],st[1],120+10*Math.sin(t*6),120+10*Math.sin(t*6));g.fillStyle=YEL;g.fill();g.globalAlpha=1;stern(st[0],st[1],74,YEL,Math.sin(t*3)*.15,11);
  let x=lerp(A[0],B[0],f),y=lerp(A[1],B[1],f)-Math.sin(f*PI)*62;if(fall>0){x-=fall*230;y+=-240*fall+980*fall*fall}ton(x,Math.min(y,1180),.72,t,{col:fall>0?'#8D94AE':ORG,look:fall>0?[0,1]:[.7,-.8],mood:fall>0?1:0,dir:-.8});
- sing(185,1180,.72,t,{mund:t<k?.45+.5*u/6+.1*Math.sin(t*30):.35,mood:t<k?0:-1,look:t<k?[.7,-.8]:[.8,.3],rot:t<k?u/6:1});mikro(275,1165,.62,-.35);
+ sing(185,1180,.72,t,{mund:t<k||neu?.45+.5*u/6+.1*Math.sin(t*30):.35,mood:t<k||neu?0:-1,look:t<k||neu?[.7,-.8]:[.8,.3],rot:t<k||neu?u/6:1});mikro(275,1165,.62,-.35);
  if(fall>0)tag('krächz!',300,770,84,RED,WHITE,pop(t,k+.05),-.08+.03*Math.sin(t*40));
  text('Wie singt man',540,205,96,WHITE,{st:26});text('so extrem hoch?',540,325,112,YEL,{st:26})}
 function frage(t){const a=S[1],u=io(pr(t,a,1.1));bg('#2E6FD6');strahlen('#3978DC',t);sing(540,940,1.35,t,{mood:-1,look:[lerp(-.8,.8,u),.3]});const w=68;for(let i=0;i<16;i++){rr(i*w-4,1060,w,250,8);fs(i>=14?YEL:WHITE,8)}for(let i=0;i<15;i++)if([0,1,3,4,5].includes(i%7)){rr(i*w+42,1060,44,145,6);fs(INK,0)}const x=lerp(60,1005,u);at(x,1035-Math.abs(Math.sin(t*12))*16,1,0,()=>{pts([[-42,-85],[42,-85],[0,0]]);g.closePath();fs(RED,11)});tag('Ganz da oben!',540,245,110,YEL,INK,pop(t,a+.5),-.03)}

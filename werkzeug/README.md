@@ -32,7 +32,9 @@ Seit 30.12.2026 auch: dartscheibe (hi = Felder einfärben, ges=1 fieses Gesicht)
 ## Länge und Tempo
 Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den Videos vom 27. bis 29.12. vergleichen. Den Grafikstil bis dahin nicht ändern.
 - Ziel 20-25 s, höchstens 28 s (etwa 45-65 Wörter, 6-9 Sätze). Genau EINE Idee pro Video. Alle Folgen bis 29.12.2026 sind länger; nur Technik und Stil übernehmen.
+- Vor jedem Drehbuch `lernen.md` lesen, dort stehen die aktuellen Regeln und Messwerte.
 - Sekunde 0-2: mitten in der Handlung, etwas geht schief oder überrascht (Vorbild freistoss: Ball fliegt vorbei, nach 3 s noch 71 % dabei; ruhige Anfänge wie schneestille nur 35 %). Bild schon in Bewegung, Titel sichtbar. Keine Begrüßung, kein Anlauf.
+- Die Panne muss nach spätestens 1,5 s zu sehen sein und im ersten Satz gesagt werden (seit 30.12.2026).
 - Einzelvideos (9:00 und 19:00) zu Themen mit Fans: Sport, Musik, Games, Filme, Technik. Die drei meistgesehenen Videos bis 29.12. waren K-Pop, Skispringen und Fußball.
 - Mindestens alle 3 s etwas Neues im Bild. Pausen zwischen Sätzen 0.1-0.25 s, nur vor der Pointe länger.
 - Auflösung erst im letzten Drittel, Schluss höchstens 2 s.
