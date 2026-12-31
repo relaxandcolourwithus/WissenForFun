@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Mitternacht! Alle jubeln. Aber seine Nachricht hängt fest!",
+"start": 0.25,
+"end": 3.769
+},
+{
+"scene": "voll",
+"text": "Dabei hat das Handy doch vollen Empfang!",
+"start": 3.919,
+"end": 5.714
+},
+{
+"scene": "balken",
+"text": "Die Balken zeigen aber nur, wie gut dich der Funkmast erreicht.",
+"start": 5.914,
+"end": 9.056
+},
+{
+"scene": "voll2",
+"text": "Wie voll es dort ist, verraten sie nicht.",
+"start": 9.256,
+"end": 10.889
+},
+{
+"scene": "mast",
+"text": "Denn alle in der Nähe teilen sich das Netz. Und jetzt wollen alle auf einmal durch!",
+"start": 11.289,
+"end": 15.59
+},
+{
+"scene": "tipp",
+"text": "Mein Tipp: Schick nur Text statt Video. Oder nutz das Internet zu Hause.",
+"start": 15.84,
+"end": 20.541
+},
+{
+"scene": "ende",
+"text": "Und wer bekommt deine erste Nachricht?",
+"start": 20.791,
+"end": 22.396
+}
+]

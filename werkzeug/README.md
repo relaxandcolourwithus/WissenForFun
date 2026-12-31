@@ -29,6 +29,8 @@ Seit 29.12.2026 auch: fussball (strand=1 Strandball), tor, kicker (Mensch von vo
 
 Seit 30.12.2026 auch: dartscheibe (hi = Felder einfärben, ges=1 fieses Gesicht), dpos (Punkt auf der Scheibe), dart, ziel (Fadenkreuz), brust (Brustbild, mund, mood, lang), mikro, kessel, stimmlippen, tastentreppe, srakete (Silvesterrakete mit Gesicht), funken (großer Funkenball), salz, sekt (Flasche, korken 0..1). In sfx.json gibt es zusätzlich "still": [["Satz+Sekunden", Dauer]], dann schweigt die Musik kurz vor der Pointe.
 
+Seit 31.12.2026 auch: fernseher (Röhrengerät mit Gesicht oder eigenem Bild), melone (Hut und Fliege für brust), sofa (erst Lehne, dann Figuren, dann Sitz), flagge (britisch), kamera, klappe, korken (breit 0..1), gas, mauer (p = Durchbruch), blase (Nachricht als Figur, dreh=1 Ladekreis), handy, balkenGross, funkmast, lampe. Bei sekt() blendet korken:9 den eingebauten Korken aus. "WLAN" spricht die Stimme undeutlich, besser "Internet zu Hause".
+
 ## Länge und Tempo
 Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den Videos vom 27. bis 29.12. vergleichen. Den Grafikstil bis dahin nicht ändern.
 - Ziel 20-25 s, höchstens 28 s (etwa 45-65 Wörter, 6-9 Sätze). Genau EINE Idee pro Video. Alle Folgen bis 29.12.2026 sind länger; nur Technik und Stil übernehmen.
@@ -75,3 +77,6 @@ Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den
 - 2026-12-30 dartscheibe: Warum liegt neben der 20 die 1? (Darts-WM), kleine Zahlen neben großen, Tipp links unter die Mitte (Stimme 4)
 - 2026-12-30 feuerwerksfarben: Silvester-Geheimnisse 1/3, Strontium, Barium, Natrium, Kupfer, warum Blau schwer ist (Stimme 2)
 - 2026-12-30 pfeifregister: Wie singt man so extrem hoch? 9 Opernsängerinnen, 20.000 Bilder pro Sekunde, Stimmlippen klatschen (Stimme 4)
+- 2026-12-31 dinner: Warum kennt England Dinner for One kaum? 1963 vom NDR auf Englisch gefilmt, erst 2018 im britischen Fernsehen (Stimme 2)
+- 2026-12-31 sektkorken: Silvester-Geheimnisse 2/3, Korken etwa 70 km/h, Gas mit Überschall, Stoßwelle und Korkenausdehnung (Stimme 4)
+- 2026-12-31 handynetz: Warum hängt deine Neujahrs-Nachricht? Balken zeigen nur die Funkstrecke, geteilte Kapazität der Funkzelle (Stimme 2)

@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Alle sprechen mit! Nur der Gast aus England kennt den Sketch nicht!",
+"start": 0.25,
+"end": 4.415
+},
+{
+"scene": "wie",
+"text": "Hä? Dinner for One ist doch komplett auf Englisch!",
+"start": 4.565,
+"end": 7.033
+},
+{
+"scene": "briten",
+"text": "Und gespielt haben ihn sogar zwei Briten.",
+"start": 7.233,
+"end": 9.017
+},
+{
+"scene": "ndr",
+"text": "Aber gefilmt hat ihn Neunzehnhundertdreiundsechzig ein deutscher Sender.",
+"start": 9.217,
+"end": 12.685
+},
+{
+"scene": "hier",
+"text": "Hier läuft er seit Jahrzehnten jedes Silvester.",
+"start": 12.885,
+"end": 15.203
+},
+{
+"scene": "uk",
+"text": "Und in England? Da kam er erst Zweitausendachtzehn ins Fernsehen!",
+"start": 15.603,
+"end": 19.113
+},
+{
+"scene": "ende",
+"text": "Wer spricht bei euch heute jedes Wort mit?",
+"start": 19.363,
+"end": 20.975
+}
+]

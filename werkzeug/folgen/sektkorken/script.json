@@ -1,0 +1,10 @@
+[
+["hook","Der Korken sollte leise raus. Jetzt ist die Lampe kaputt!",0.15],
+["schnell","Knallt es, weil der Korken so schnell ist?",0.2],
+["nein","Nein! Der fliegt nur etwa siebzig Kilometer pro Stunde.",0.2],
+["gas","Viel schneller ist das Gas, das hinter ihm herausschießt.",0.45],
+["mauer","Es durchbricht sogar die Schallmauer!",0.2],
+["knall","Diese Stoßwelle und der Korken, der schlagartig breiter wird, machen zusammen den Knall.",0.25],
+["tipp","Darum: Korken gut festhalten und nie auf Menschen zielen!",0.25],
+["ende","Und warum halten gute Vorsätze so selten?",1.0]
+]

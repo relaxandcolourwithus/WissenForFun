@@ -2,7 +2,8 @@
 "Creator Search Insights" mit Filter "Content-Lücke" geht beim Nutzer nicht (30.12.2026): nicht mehr danach fragen. Stattdessen jeden Tag per Websuche häufig gestellte Fragen zu Fan-Themen suchen und die nehmen, zu denen es kaum gute kurze deutsche Videos gibt (Einschätzung, keine gemessene Zahl).
 Format: Datum | Frage | wo gefunden | verwendet am
 
-(noch leer)
+- 31.12.2026 | Warum kennt in England kaum jemand Dinner for One? | Websuche, viele Treffer nur zu Sendeterminen, kein kurzes deutsches Erklärvideo gefunden (Einschätzung) | verwendet am 31.12.2026
+- 31.12.2026 | Warum kommen Neujahrsgrüße trotz vollem Empfang nicht an? | Websuche, mehrere Ratgeber und Forenfragen, kein kurzes Video gefunden (Einschätzung) | verwendet am 31.12.2026
 
 # Themen aus der weltweiten TikTok-Trendliste
 Quelle: Bildschirmfotos vom Nutzer, 26.12.2026. Das sind Aufrufzahlen, KEINE Content-Lücke. Nur als Aufhänger nehmen, wenn das Thema am Bautag noch aktuell ist; Fakten neu prüfen. Keine echten Personen zeichnen, keine Logos, keine Originalmusik.

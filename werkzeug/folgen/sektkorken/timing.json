@@ -1,0 +1,50 @@
+[
+{
+"scene": "hook",
+"text": "Der Korken sollte leise raus. Jetzt ist die Lampe kaputt!",
+"start": 0.25,
+"end": 3.445
+},
+{
+"scene": "schnell",
+"text": "Knallt es, weil der Korken so schnell ist?",
+"start": 3.595,
+"end": 5.407
+},
+{
+"scene": "nein",
+"text": "Nein! Der fliegt nur etwa siebzig Kilometer pro Stunde.",
+"start": 5.607,
+"end": 8.998
+},
+{
+"scene": "gas",
+"text": "Viel schneller ist das Gas, das hinter ihm herausschießt.",
+"start": 9.198,
+"end": 12.122
+},
+{
+"scene": "mauer",
+"text": "Es durchbricht sogar die Schallmauer!",
+"start": 12.572,
+"end": 14.221
+},
+{
+"scene": "knall",
+"text": "Diese Stoßwelle und der Korken, der schlagartig breiter wird, machen zusammen den Knall.",
+"start": 14.421,
+"end": 19.044
+},
+{
+"scene": "tipp",
+"text": "Darum: Korken gut festhalten und nie auf Menschen zielen!",
+"start": 19.294,
+"end": 22.287
+},
+{
+"scene": "ende",
+"text": "Und warum halten gute Vorsätze so selten?",
+"start": 22.537,
+"end": 24.737
+}
+]
