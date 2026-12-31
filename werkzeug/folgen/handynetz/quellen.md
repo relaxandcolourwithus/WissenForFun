@@ -1,0 +1,3 @@
+- teltarif: https://www.teltarif.de/mobilfunknetz-silvester-empfang/news/108968.html
+- Dr. Web: https://www.drweb.de/wie-funktioniert-das-mobilfunknetz-in-deutschland/
+- T-Mobile: https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean

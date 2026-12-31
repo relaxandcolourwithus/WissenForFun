@@ -49,3 +49,11 @@ Stärkster Absprung nach dem Einstieg: Dartscheibe Sekunde 3 bis 8 (69 auf 45 %,
 - 31.12.2026: Dinner for One läuft heute auf vielen Sendern (ruhrnachrichten.de, 30.12.2026). Zieht, weil jede Familie jemanden hat, der mitspricht. Genutzt für Video 1.
 - 31.12.2026: Neujahrsgrüße und volle Netze um Mitternacht (teltarif.de, 30.12.2026). Zieht, weil es heute Nacht jeden selbst betreffen kann. Genutzt für Video 3.
 - 31.12.2026: Jahresrückblicke im Format "A random day in ..." und Spotify Wrapped waren im Dezember in Deutschland stark (metricool.com/de/tiktok-trends, Stand 21.12.2026). Zieht, weil es leicht nachzumachen ist. Idee: "Woher weiß eine App, was dein Jahr war?"
+
+## YouTube (Kanal WissenForFun, ab 4.1.2027 täglich 17:00 Uhr das beste TikTok-Video vom Vortag)
+| Online seit | Video | Aufrufe | Likes | gemessen am |
+|---|---|---|---|---|
+| 30.12.2026 | Bleigießen | 936 | 9 | 31.12.2026, 17:20 Uhr |
+| 31.12.2026 | 1. Januar | 195 | 1 | 31.12.2026, 17:20 Uhr (nach 20 Minuten) |
+
+Hinweis: Bleigießen hatte auf TikTok nur 96 Aufrufe, auf YouTube etwa zehnmal so viele. Erst ein Video, noch keine Regel.

@@ -1,0 +1,3 @@
+- Chortle: https://www.chortle.co.uk/news/2018/12/10/41888/after_55_years,_dinner_for_one_gets_its_first_british_tv_broadcast
+- Wunschliste: https://www.wunschliste.de/tvnews/m/dinner-for-one-wird-erstmals-in-grossbritannien-gezeigt
+- History Hit: https://www.historyhit.com/culture/dinner-for-one/

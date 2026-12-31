@@ -1,0 +1,2 @@
+- TU Wien: https://www.tuwien.at/tu-wien/aktuelles/news/news/endlich-geklaert-die-physik-des-sektkorkenknallens
+- futurezone: https://futurezone.at/science/wie-beim-oeffnen-von-sekt-die-schallmauer-durchbrochen-wird-tu-wien-forschung-physik/402717475
