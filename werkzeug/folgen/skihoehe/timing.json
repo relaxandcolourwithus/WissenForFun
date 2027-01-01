@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Der Boden ist weg! Und er rast mit neunzig Sachen ins Leere!",
+"start": 0.25,
+"end": 3.821
+},
+{
+"scene": "beine",
+"text": "Warum bricht er sich beim Landen nicht die Beine?",
+"start": 3.971,
+"end": 6.045
+},
+{
+"scene": "rate",
+"text": "Rate mal, wie hoch er gerade fliegt! Zwanzig Meter? Zehn?",
+"start": 6.245,
+"end": 9.714
+},
+{
+"scene": "fuenf",
+"text": "Meistens sind es nicht mal fünf!",
+"start": 10.164,
+"end": 11.676
+},
+{
+"scene": "hang",
+"text": "Denn der Hang fällt unter ihm fast genauso ab wie seine Flugbahn.",
+"start": 11.926,
+"end": 15.146
+},
+{
+"scene": "gleit",
+"text": "Darum knallt er nicht auf den Boden, er gleitet schräg hinein.",
+"start": 15.346,
+"end": 18.56
+},
+{
+"scene": "ende",
+"text": "Würdest du da runterspringen?",
+"start": 18.81,
+"end": 20.145
+}
+]

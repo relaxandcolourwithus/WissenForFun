@@ -31,6 +31,8 @@ Seit 30.12.2026 auch: dartscheibe (hi = Felder einfärben, ges=1 fieses Gesicht)
 
 Seit 31.12.2026 auch: fernseher (Röhrengerät mit Gesicht oder eigenem Bild), melone (Hut und Fliege für brust), sofa (erst Lehne, dann Figuren, dann Sitz), flagge (britisch), kamera, klappe, korken (breit 0..1), gas, mauer (p = Durchbruch), blase (Nachricht als Figur, dreh=1 Ladekreis), handy, balkenGross, funkmast, lampe. Bei sekt() blendet korken:9 den eingebauten Korken aus. "WLAN" spricht die Stimme undeutlich, besser "Internet zu Hause".
 
+Seit 01.01.2027 auch: flieger (Skispringer mit großem Gesicht, arm=1 rudert), tanne, kniebein (Knie mit Gesicht), hochhaus (n Stockwerke), giraffe, bett (erst 0, dann kopf, dann 1), kopf, wort (sturer Kasten mit Text), buch, klotz und KZ/KC (Klötzchen), gamepad, chip (aus=1 abgestürzt), kopfhoerer. Nach voice.py die Sätze mit `python3 asr.py <folge>` gegenlesen (Modell sherpa-onnx-whisper-small in stimme/ laden).
+
 ## Länge und Tempo
 Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den Videos vom 27. bis 29.12. vergleichen. Den Grafikstil bis dahin nicht ändern.
 - Ziel 20-25 s, höchstens 28 s (etwa 45-65 Wörter, 6-9 Sätze). Genau EINE Idee pro Video. Alle Folgen bis 29.12.2026 sind länger; nur Technik und Stil übernehmen.
@@ -80,3 +82,6 @@ Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den
 - 2026-12-31 dinner: Warum kennt England Dinner for One kaum? 1963 vom NDR auf Englisch gefilmt, erst 2018 im britischen Fernsehen (Stimme 2)
 - 2026-12-31 sektkorken: Silvester-Geheimnisse 2/3, Korken etwa 70 km/h, Gas mit Überschall, Stoßwelle und Korkenausdehnung (Stimme 4)
 - 2026-12-31 handynetz: Warum hängt deine Neujahrs-Nachricht? Balken zeigen nur die Funkstrecke, geteilte Kapazität der Funkzelle (Stimme 2)
+- 2027-01-01 skihoehe: Wie hoch fliegen Skispringer wirklich? (Neujahrsspringen), meist unter 5 m, Hang folgt der Flugbahn (Stimme 4)
+- 2027-01-01 vorsaetze: Silvester-Geheimnisse 3/3, etwas lassen 47 %, etwas Neues anfangen 59 %, Studie aus Schweden (Stimme 2)
+- 2027-01-01 killscreen: Tetris stürzt ab, warum jubelt er? Level 29, Fingertrommeln, Level 157, 13-Jähriger (Stimme 4)

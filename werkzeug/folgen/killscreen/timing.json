@@ -1,0 +1,50 @@
+[
+{
+"scene": "hook",
+"text": "Mitten im Rekord friert sein Spiel ein! Und er jubelt?",
+"start": 0.25,
+"end": 3.571
+},
+{
+"scene": "ende0",
+"text": "Tetris hat kein Ende. Die Steine fallen nur immer schneller.",
+"start": 3.721,
+"end": 6.83
+},
+{
+"scene": "l29",
+"text": "Ab Level neunundzwanzig galt es lange als unspielbar.",
+"start": 7.03,
+"end": 9.811
+},
+{
+"scene": "trommel",
+"text": "Bis Spieler anfingen, mit den Fingern auf den Controller zu trommeln.",
+"start": 10.011,
+"end": 13.51
+},
+{
+"scene": "l157",
+"text": "Ein Dreizehnjähriger kommt so bis Level hundertsiebenundfünfzig.",
+"start": 13.71,
+"end": 17.064
+},
+{
+"scene": "absturz",
+"text": "Da kommt der Code nicht mehr mit. Absturz!",
+"start": 17.464,
+"end": 19.813
+},
+{
+"scene": "sieg",
+"text": "Als erster Mensch hat er das Spiel besiegt!",
+"start": 20.013,
+"end": 22.157
+},
+{
+"scene": "ende",
+"text": "Welches Spiel hast du nie geschafft?",
+"start": 22.407,
+"end": 24.086
+}
+]

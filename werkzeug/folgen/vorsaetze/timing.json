@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Nie wieder Handy im Bett! Zack, da leuchtet es schon wieder!",
+"start": 0.25,
+"end": 4.036
+},
+{
+"scene": "schwach",
+"text": "Ist er einfach zu schwach?",
+"start": 4.186,
+"end": 5.147
+},
+{
+"scene": "worte",
+"text": "Vielleicht liegt es an zwei kleinen Wörtern: Nie wieder!",
+"start": 5.347,
+"end": 8.35
+},
+{
+"scene": "lassen",
+"text": "Wer etwas lassen wollte, schaffte das in einer Studie zu siebenundvierzig Prozent.",
+"start": 8.6,
+"end": 12.973
+},
+{
+"scene": "neu",
+"text": "Wer etwas Neues anfangen wollte: zu neunundfünfzig!",
+"start": 13.323,
+"end": 16.227
+},
+{
+"scene": "tipp",
+"text": "Also nicht: Handy weg! Sondern: Jeden Abend ein paar Seiten lesen!",
+"start": 16.477,
+"end": 20.742
+},
+{
+"scene": "ende",
+"text": "Und was fängst du dieses Jahr Neues an?",
+"start": 20.992,
+"end": 22.651
+}
+]

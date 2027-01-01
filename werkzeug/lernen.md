@@ -9,11 +9,13 @@ Wunsch des Nutzers vom 30.12.2026: Trends laufend auswerten, sich daran halten u
 - Videos mit ähnlichem Alter vergleichen (frische Videos haben noch wenig Aufrufe). Kürzere Videos werden automatisch öfter zu Ende gesehen, deshalb auch "angesehen in %" beachten.
 - Trends: Thema oder Format übernehmen, nie fremde Musik, Figuren oder Texte. Quelle und Datum notieren. Keine Garantie auf viral versprechen.
 
-## Regeln, die gerade gelten (noch Vermutungen, Stand 31.12.2026)
-1. Die Panne ist nach spätestens 1,5 s zu SEHEN und wird im ersten Satz gesagt. (Freistoß 71 % und Dartscheibe 69 % nach 3 s; Feuerwerk mit Panne erst bei 2,3 s nur 55 %.)
+## Regeln, die gerade gelten (noch Vermutungen, Stand 01.01.2027)
+1. Die Panne ist nach spätestens 1,5 s zu SEHEN und wird im ersten Satz gesagt. (Sektkorken 76 %, Freistoß 71 % und Dartscheibe 69 % nach 3 s; Feuerwerk mit Panne erst bei 2,3 s nur 55 %.) Genauer seit 01.01.2027: Es hilft, wenn dabei sichtbar etwas kaputtgeht oder danebengeht (Lampe, Tor, Dartscheibe). Eine bloß peinliche oder lästige Lage zieht weniger (Dinner for One 53 %, Neujahrs-Nachricht 48 %). Alle unter 200 Aufrufen außer Dartscheibe, also Hinweis.
 2. Themen mit Fans schlagen Alltagsthemen. (Leuchtstäbe/K-Pop 555, Dartscheibe 300, Skispringen 169, Freistoß 128 Aufrufe; Schnee, Bleigießen, Kalender 72 bis 89. Ausnahmen: Rakete nur 78, Feuerwerk am Tag vor Silvester 207.)
 3. Kurz ist gut: Die beiden ersten Videos mit 24 s haben die höchsten Werte bis zum Ende (28 % und 31 %).
 4. Hinweis (nur 81 Aufrufe): Auch nach einem guten Anfang verliert man die Leute in der Mitte. Pfeifregister fiel zwischen Sekunde 6 und 11 von 35 % auf 14 %, genau bei Fachwort, Teekessel-Vergleich und dem langen Satz über die Forscher. Deshalb in der Mitte bei der Figur und ihrem Problem bleiben, kurze Sätze, Studien und Fachwörter weglassen oder nur auf Schilder.
+5. Hinweis (82 Aufrufe): Eine falsche Erklärung, die sofort mit "Nein!" aufgelöst wird, hält in der Mitte. Sektkorken hatte bei 12 s noch 49 %, Dinner 36 %, Neujahrs-Nachricht 24 %.
+6. Hinweis: Silvesterthemen brachten am 31.12. nur 68 bis 82 Aufrufe. Am Feiertag selbst lieber Fan-Themen ohne Feiertag.
 
 ## Offene Baustelle
 Likes und Teilen: Die Leuchtstäbe bekamen 11 Likes je 100 Aufrufe und wurden 7-mal geteilt, alle anderen Videos 0-mal. Vermutung: Fans teilen, was sie selbst betrifft ("das bist du beim Konzert").
@@ -23,7 +25,8 @@ Likes und Teilen: Die Leuchtstäbe bekamen 11 Likes je 100 Aufrufe und wurden 7-
 |---|---|---|---|
 | 30.12.2026 | Die vier Änderungen (Einstieg, Fan-Themen, 20-25 s, Schlussfrage) | Aufrufe, bis zum Ende | läuft bis 6.1.2027 |
 | 30.12.2026, 19 Uhr | Pfeifregister: Stimme kippt schon bei 1 s statt bei 2,7 s | über 65 % nach 3 s | nicht erreicht: 57 % nach 3 s (nach 1 s aber 83 %), nur 81 Aufrufe, also Hinweis. Früher Bruch allein reicht nicht |
-| 31.12.2026, 9 Uhr | Dinner for One: Schluss "Wer spricht alles mit? Schick's ihm!", ein Moment, den man an Freunde schickt | mindestens 1-mal geteilt je 100 Aufrufe | offen |
+| 31.12.2026, 9 Uhr | Dinner for One: Schluss "Wer spricht alles mit? Schick's ihm!", ein Moment, den man an Freunde schickt | mindestens 1-mal geteilt je 100 Aufrufe | nicht erreicht: 0-mal geteilt bei 73 Aufrufen (nach 22 h), nur Hinweis. Die Bitte zum Verschicken allein reicht nicht |
+| 01.01.2027, 9 Uhr | Skihöhe: Zuschauer raten mit (Höhenanzeige läuft ab 0,75 s, dann 20 m? 10 m?, Auflösung bei 10 s) | mindestens 45 % nach 10 s (Dartscheibe und Sektkorken als Maßstab) | offen |
 
 ## Messwerte (bis 29.12. Stand 30.12.2026, 18:35 Uhr; 30.12. Stand 31.12.2026, 6:45 Uhr)
 | Video | Aufrufe | 1 s | 3 s | angesehen | bis Ende | Likes | geteilt |
@@ -40,7 +43,11 @@ Likes und Teilen: Die Leuchtstäbe bekamen 11 Likes je 100 Aufrufe und wurden 7-
 | 30.12. Dartscheibe (nach 22,5 h) | 312 | 85 % | 69 % | 55 % | 27 % | 4 | 0 |
 | 30.12. Feuerwerk (nach 16,5 h) | 211 | 73 % | 55 % | 48 % | 31 % | 4 | 0 |
 | 30.12. Pfeifregister (nach 12,5 h) | 81 | 83 % | 57 % | 31 % | 9 % | 2 | 0 |
+| 31.12. Dinner for One (nach 22 h) | 73 | 76 % | 53 % | 45 % | 24 % | 1 | 0 |
+| 31.12. Sektkorken (nach 16 h) | 82 | 87 % | 76 % | 58 % | 31 % | 3 | 0 |
+| 31.12. Neujahrs-Nachricht (nach 12 h) | 68 | 75 % | 48 % | 39 % | 15 % | 0 | 0 |
 
+Absprünge am 31.12.: Dinner Sekunde 1 bis 2 (76 auf 60 %, Familie und Gast, nichts geht kaputt). Sektkorken Sekunde 3 bis 4 (76 auf 63 %, Wechsel zur Frage nach dem Tempo). Neujahrs-Nachricht Sekunde 1 bis 2 (75 auf 55 %) und 9 bis 12 (36 auf 24 %, Erklärung der Empfangsbalken).
 Stärkster Absprung nach dem Einstieg: Dartscheibe Sekunde 3 bis 8 (69 auf 45 %, "Nächster Versuch" und "Hat er einfach nur Pech?"), Feuerwerk Sekunde 0 bis 2 (100 auf 58 %, Panne noch nicht zu sehen), Pfeifregister Sekunde 6 bis 11 (35 auf 14 %).
 
 ## Trends mit Datum und Quelle
@@ -49,11 +56,17 @@ Stärkster Absprung nach dem Einstieg: Dartscheibe Sekunde 3 bis 8 (69 auf 45 %,
 - 31.12.2026: Dinner for One läuft heute auf vielen Sendern (ruhrnachrichten.de, 30.12.2026). Zieht, weil jede Familie jemanden hat, der mitspricht. Genutzt für Video 1.
 - 31.12.2026: Neujahrsgrüße und volle Netze um Mitternacht (teltarif.de, 30.12.2026). Zieht, weil es heute Nacht jeden selbst betreffen kann. Genutzt für Video 3.
 - 31.12.2026: Jahresrückblicke im Format "A random day in ..." und Spotify Wrapped waren im Dezember in Deutschland stark (metricool.com/de/tiktok-trends, Stand 21.12.2026). Zieht, weil es leicht nachzumachen ist. Idee: "Woher weiß eine App, was dein Jahr war?"
+- 01.01.2027: Vierschanzentournee, Neujahrsspringen heute um 16:30 Uhr (joyn.de, 31.12.2026). Zieht, weil viele heute zusehen. Skispringen war schon am 28.12. unter den besseren Videos. Genutzt für Video 1.
+- 01.01.2027: #newyearnewme mit 2,4 Mio. Videos und #2027predictions (que.es, 30.12.2026, spanische Seite). Zieht, weil jeder über sich selbst reden kann; laut Artikel lässt der Schub ab 2.1. nach. Genutzt für Video 2, danach keine Neujahrsthemen mehr.
+- 01.01.2027: Rückblick "Recap your 2026" läuft laut que.es noch bis etwa 6.1. Nicht genutzt, lebt von fremder Musik.
 
 ## YouTube (Kanal WissenForFun, ab 4.1.2027 täglich 17:00 Uhr das beste TikTok-Video vom Vortag)
 | Online seit | Video | Aufrufe | Likes | gemessen am |
 |---|---|---|---|---|
 | 30.12.2026 | Bleigießen | 936 | 9 | 31.12.2026, 17:20 Uhr |
 | 31.12.2026 | 1. Januar | 195 | 1 | 31.12.2026, 17:20 Uhr (nach 20 Minuten) |
+| 30.12.2026 | Bleigießen | 1195 | 16 | 01.01.2027, 6:45 Uhr |
+| 31.12.2026 | 1. Januar | 953 | 9 | 01.01.2027, 6:45 Uhr (nach 14 Stunden) |
 
+Auch der 1. Januar läuft auf YouTube viel besser (953) als auf TikTok (72). Zwei von zwei Videos, weiter nur Hinweis.
 Hinweis: Bleigießen hatte auf TikTok nur 96 Aufrufe, auf YouTube etwa zehnmal so viele. Erst ein Video, noch keine Regel.

@@ -4,6 +4,8 @@ Format: Datum | Frage | wo gefunden | verwendet am
 
 - 31.12.2026 | Warum kennt in England kaum jemand Dinner for One? | Websuche, viele Treffer nur zu Sendeterminen, kein kurzes deutsches Erklärvideo gefunden (Einschätzung) | verwendet am 31.12.2026
 - 31.12.2026 | Warum kommen Neujahrsgrüße trotz vollem Empfang nicht an? | Websuche, mehrere Ratgeber und Forenfragen, kein kurzes Video gefunden (Einschätzung) | verwendet am 31.12.2026
+- 01.01.2027 | Wie hoch fliegen Skispringer über dem Boden? | Websuche, fast nur Physikaufgaben, Lexikon und Forenfragen, kein kurzes deutsches Video gefunden (Einschätzung) | verwendet am 01.01.2027
+- 01.01.2027 | Kann man Tetris durchspielen? | Websuche, viele Meldungen von 2024, kaum deutsche Erklärungen zum Absturz (Einschätzung) | verwendet am 01.01.2027
 
 # Themen aus der weltweiten TikTok-Trendliste
 Quelle: Bildschirmfotos vom Nutzer, 26.12.2026. Das sind Aufrufzahlen, KEINE Content-Lücke. Nur als Aufhänger nehmen, wenn das Thema am Bautag noch aktuell ist; Fakten neu prüfen. Keine echten Personen zeichnen, keine Logos, keine Originalmusik.

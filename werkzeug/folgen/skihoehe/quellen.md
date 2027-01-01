@@ -1,0 +1,4 @@
+- Berkutschi, Flugkurve (Abstand meist unter fünf Metern): https://berkutschi.com/de/front/encyclopedia/flugkurve
+- Berkutschi, Aufsprunghang: https://berkutschi.com/de/front/encyclopedia/aufsprunghang
+- Smithsonian (Höhe, Hang folgt der Flugbahn, gut 90 km/h): https://www.smithsonianmag.com/science-nature/the-freaky-physics-of-ski-jump-180979554/
+- Live Science (warum die Landung nicht hart ist): https://www.livescience.com/61838-ski-snowboard-legs-knees-physics.html

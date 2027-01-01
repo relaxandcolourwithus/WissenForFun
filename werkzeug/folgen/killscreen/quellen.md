@@ -1,0 +1,3 @@
+- PC Gamer (Level 29, Fingertrommeln, Absturz): https://www.pcgamer.com/after-34-years-a-13-year-old-prodigy-has-become-the-first-person-to-beat-tetris-by-reaching-the-holy-grail-of-high-level-play-a-true-killscreen/
+- Tom's Hardware (Level 157, Überlauf im Code): https://www.tomshardware.com/video-games/retro-gaming/tetris-was-finally-beaten-after-34-years-game-kill-screen-pops-up-at-level-157-hypertapping-and-rolling-were-key-techniques
+- Popular Science: https://www.popsci.com/technology/tetris-beat-kill-screen/

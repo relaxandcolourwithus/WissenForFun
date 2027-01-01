@@ -1,0 +1,2 @@
+- Studie aus Schweden, 1.066 Teilnehmende, Selbstauskunft (PLOS ONE 2020): https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288/
+- Weltwirtschaftsforum zur Studie, mit Tipp zum Umformulieren: https://www.weforum.org/stories/emerging-technologies/new-year-resolutions-goals-science/

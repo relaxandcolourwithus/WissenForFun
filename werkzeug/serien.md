@@ -10,7 +10,7 @@ Gibt der Nutzer einen Teil nicht frei, den Teil am nächsten Tag erneut anbieten
 ## 2. Silvester-Geheimnisse (ab 30.12.2026)
 - [x] Teil 1/3: Woher kommen die Farben im Feuerwerk? (gebaut am 30.12.2026, gepostet am 30.12.2026)
 - [x] Teil 2/3: Warum knallt der Sektkorken? (gebaut am 31.12.2026, gepostet am 31.12.2026)
-- [ ] Teil 3/3: Warum scheitern gute Vorsätze so oft?
+- [x] Teil 3/3: Warum scheitern gute Vorsätze so oft? (gebaut am 01.01.2027)
 
 ## 3. Warum macht dein Körper das? (danach)
 - [ ] Teil 1/3: Gänsehaut
