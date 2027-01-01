@@ -17,6 +17,9 @@ Wunsch des Nutzers vom 30.12.2026: Trends laufend auswerten, sich daran halten u
 5. Hinweis (82 Aufrufe): Eine falsche Erklärung, die sofort mit "Nein!" aufgelöst wird, hält in der Mitte. Sektkorken hatte bei 12 s noch 49 %, Dinner 36 %, Neujahrs-Nachricht 24 %.
 6. Hinweis: Silvesterthemen brachten am 31.12. nur 68 bis 82 Aufrufe. Am Feiertag selbst lieber Fan-Themen ohne Feiertag.
 
+## Offen vom 01.01.2027
+Tetris-Video (killscreen, 19:00 Uhr): TikTok meldete eine Zeitüberschreitung, unklar ob es online ist. Die Kanaldaten waren am Abend nur von 19:03 Uhr. Am nächsten Morgen zuerst mit get_data prüfen. Ist es da, diesen Abschnitt löschen. Fehlt es, den Nutzer fragen, ob und wann es gepostet werden soll (Datei videos/2027-01-01-3-killscreen.mp4), nicht von allein nachposten.
+
 ## Offene Baustelle
 Likes und Teilen: Die Leuchtstäbe bekamen 11 Likes je 100 Aufrufe und wurden 7-mal geteilt, alle anderen Videos 0-mal. Vermutung: Fans teilen, was sie selbst betrifft ("das bist du beim Konzert").
 
