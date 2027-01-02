@@ -1,0 +1,3 @@
+- Scientific American (Muskel am Haar, Luftschicht im Fell, beim Menschen ohne Nutzen): https://www.scientificamerican.com/article/why-do-humans-get-goosebu/
+- web.de (Haare richten sich auf, größer und bedrohlicher wirken): https://web.de/magazine/wissen/wissenschaft-technik/gaensehaut-zweck-13672842
+- aponet.de (mögliche Restfunktion: Haarwachstum, Studie an Mäusen; im Video weggelassen): https://www.aponet.de/artikel/warum-wir-eine-gaensehaut-bekommen-16189

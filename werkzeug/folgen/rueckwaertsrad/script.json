@@ -1,0 +1,9 @@
+[
+["hook", "Vollgas nach vorn! Aber die Räder drehen rückwärts!", 0.15],
+["kaputt", "Ist das Auto kaputt? Nein, die Kamera ist zu langsam!", 0.2],
+["bilder", "Sie macht nur vierundzwanzig Bilder pro Sekunde.", 0.2],
+["fast", "Bis zum nächsten Bild dreht sich das Rad fast einmal herum.", 0.2],
+["zurueck", "Du siehst nur: ein kleines Stück zurück!", 0.3],
+["test", "Teste es jetzt: Dieses Rad wird die ganze Zeit nur schneller!", 2.1],
+["ende", "In welchem Film ist dir das aufgefallen?", 0.9]
+]

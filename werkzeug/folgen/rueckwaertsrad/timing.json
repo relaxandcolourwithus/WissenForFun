@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Vollgas nach vorn! Aber die Räder drehen rückwärts!",
+"start": 0.25,
+"end": 3.724
+},
+{
+"scene": "kaputt",
+"text": "Ist das Auto kaputt? Nein, die Kamera ist zu langsam!",
+"start": 3.874,
+"end": 6.961
+},
+{
+"scene": "bilder",
+"text": "Sie macht nur vierundzwanzig Bilder pro Sekunde.",
+"start": 7.161,
+"end": 9.428
+},
+{
+"scene": "fast",
+"text": "Bis zum nächsten Bild dreht sich das Rad fast einmal herum.",
+"start": 9.628,
+"end": 12.497
+},
+{
+"scene": "zurueck",
+"text": "Du siehst nur: ein kleines Stück zurück!",
+"start": 12.697,
+"end": 14.884
+},
+{
+"scene": "test",
+"text": "Teste es jetzt: Dieses Rad wird die ganze Zeit nur schneller!",
+"start": 15.184,
+"end": 18.363
+},
+{
+"scene": "ende",
+"text": "In welchem Film ist dir das aufgefallen?",
+"start": 20.463,
+"end": 22.168
+}
+]

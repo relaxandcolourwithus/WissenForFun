@@ -1,0 +1,4 @@
+- Darts Corner (Bogey-Zahlen, 170 als höchstes Finish): https://www.dartscorner.co.uk/blogs/how-to/darts-terms-a-history-comprehensive-guide-to-darts-slang
+- A-Z Darts (Bogey-Zahlen und wie man sie vermeidet): https://a-zdarts.com/blogs/all/what-is-a-bogey-in-darts-how-to-avoid-bogeys-and-bad-leaves
+- Anlass, Halbfinale am 2. und Finale am 3. Januar 2027 (SPOX): https://www.spox.com/darts/news/darts-wm-2027-kompletter-spielplan-und-turnierbaum-alle-paarungen-ergebnisse-sowie-termine-bei-der-weltmeisterschaft-im-ueberblick/bltaf6cbe0d1225cd44
+- Selbst nachgerechnet: Alle Kombinationen aus drei Pfeilen mit Doppel oder Mitte am Schluss. Bis 170 fehlen genau 159, 162, 163, 165, 166, 168 und 169.

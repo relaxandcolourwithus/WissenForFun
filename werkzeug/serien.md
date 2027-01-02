@@ -12,8 +12,8 @@ Gibt der Nutzer einen Teil nicht frei, den Teil am nächsten Tag erneut anbieten
 - [x] Teil 2/3: Warum knallt der Sektkorken? (gebaut am 31.12.2026, gepostet am 31.12.2026)
 - [x] Teil 3/3: Warum scheitern gute Vorsätze so oft? (gebaut am 01.01.2027, gepostet am 01.01.2027)
 
-## 3. Warum macht dein Körper das? (danach)
-- [ ] Teil 1/3: Gänsehaut
+## 3. Warum macht dein Körper das? (ab 02.01.2027, Abzeichen "Körper-Rätsel")
+- [x] Teil 1/3: Gänsehaut (gebaut am 02.01.2027)
 - [ ] Teil 2/3: Gähnen steckt an
 - [ ] Teil 3/3: Schrumpelige Finger im Wasser
 

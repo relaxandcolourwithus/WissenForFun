@@ -1,0 +1,9 @@
+[
+["hook", "Platsch! Schnee im Nacken! Und überall kleine Beulen!", 0.15],
+["muskel", "An jedem Haar zieht ein winziger Muskel. Hau ruck, es steht!", 0.2],
+["warm", "Wird dir davon warm? Nein!", 0.2],
+["katze", "Der Katze schon: Ihr Fell wird dick wie eine Winterjacke.", 0.2],
+["hund", "Und kommt ein Hund, sieht sie plötzlich riesig aus!", 0.35],
+["du", "Dein Körper versucht denselben Trick. Aber dein Fell ist längst weg!", 0.3],
+["ende", "Und warum ist Gähnen ansteckend?", 0.9]
+]

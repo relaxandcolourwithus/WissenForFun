@@ -1,0 +1,50 @@
+[
+{
+"scene": "hook",
+"text": "Volltreffer! Und genau jetzt sitzt er in der Falle!",
+"start": 0.25,
+"end": 3.361
+},
+{
+"scene": "rest",
+"text": "Noch hundertneunundsechzig Punkte, drei Pfeile: unmöglich!",
+"start": 3.511,
+"end": 6.549
+},
+{
+"scene": "mehr",
+"text": "Mit hundertsiebzig könnte er sofort gewinnen. Hä?",
+"start": 6.699,
+"end": 9.011
+},
+{
+"scene": "doppel",
+"text": "Der letzte Pfeil muss in ein Doppelfeld. Oder genau in die Mitte.",
+"start": 9.211,
+"end": 12.688
+},
+{
+"scene": "geht",
+"text": "Hundertsiebzig geht: sechzig, sechzig, Mitte. Sieg!",
+"start": 12.888,
+"end": 15.748
+},
+{
+"scene": "geht_nicht",
+"text": "Bei ihm bleiben am Ende neunundvierzig. Dieses Feld gibt es nicht!",
+"start": 16.048,
+"end": 19.592
+},
+{
+"scene": "profi",
+"text": "Sieben solche Pechzahlen gibt es. Profis weichen ihnen aus.",
+"start": 19.792,
+"end": 22.896
+},
+{
+"scene": "ende",
+"text": "Und was war dein bester Wurf?",
+"start": 23.096,
+"end": 24.284
+}
+]

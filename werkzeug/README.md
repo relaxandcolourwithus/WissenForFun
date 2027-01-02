@@ -33,6 +33,8 @@ Seit 31.12.2026 auch: fernseher (Röhrengerät mit Gesicht oder eigenem Bild), m
 
 Seit 01.01.2027 auch: flieger (Skispringer mit großem Gesicht, arm=1 rudert), tanne, kniebein (Knie mit Gesicht), hochhaus (n Stockwerke), giraffe, bett (erst 0, dann kopf, dann 1), kopf, wort (sturer Kasten mit Text), buch, klotz und KZ/KC (Klötzchen), gamepad, chip (aus=1 abgestürzt), kopfhoerer. Nach voice.py die Sätze mit `python3 asr.py <folge>` gegenlesen (Modell sherpa-onnx-whisper-small in stimme/ laden).
 
+Seit 02.01.2027 auch: anzeige (Zahlentafel mit Gesicht), kaefig, pechzahl (Kobold mit Zahl), katze (puff 0..1 = Fell aufgestellt), hund, haarmuskel (Haar in der Haut, u 0..1), rad (Speichenrad), auto (von der Seite). Echte Rückwärtsräder: Winkel je Bild um knapp einen Speichenabstand weiterdrehen (30 Bilder pro Sekunde), siehe rueckwaertsrad.
+
 ## Länge und Tempo
 Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den Videos vom 27. bis 29.12. vergleichen. Den Grafikstil bis dahin nicht ändern.
 - Ziel 20-25 s, höchstens 28 s (etwa 45-65 Wörter, 6-9 Sätze). Genau EINE Idee pro Video. Alle Folgen bis 29.12.2026 sind länger; nur Technik und Stil übernehmen.
@@ -85,3 +87,7 @@ Stand 29.12.2026, Test auf Wunsch des Nutzers ab 30.12.2026. Am 6.1.2027 mit den
 - 2027-01-01 skihoehe: Wie hoch fliegen Skispringer wirklich? (Neujahrsspringen), meist unter 5 m, Hang folgt der Flugbahn (Stimme 4)
 - 2027-01-01 vorsaetze: Silvester-Geheimnisse 3/3, etwas lassen 47 %, etwas Neues anfangen 59 %, Studie aus Schweden (Stimme 2)
 - 2027-01-01 killscreen: Tetris stürzt ab, warum jubelt er? Level 29, Fingertrommeln, Level 157, 13-Jähriger (Stimme 4)
+
+- 2027-01-02 bogey: Warum ist 169 beim Darts schlechter als 170? (Darts-WM, Halbfinale), letzter Pfeil Doppel oder Mitte, sieben Pechzahlen (Stimme 2)
+- 2027-01-02 gaensehaut: Körper-Rätsel 1/3, Muskel am Haar, Fell wärmt und macht groß, beim Menschen kein Fell mehr (Stimme 4)
+- 2027-01-02 rueckwaertsrad: Warum drehen sich Räder im Film rückwärts? 24 Bilder pro Sekunde, Live-Versuch im Video (Stimme 2)

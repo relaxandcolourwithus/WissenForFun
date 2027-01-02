@@ -1,0 +1,44 @@
+[
+{
+"scene": "hook",
+"text": "Platsch! Schnee im Nacken! Und überall kleine Beulen!",
+"start": 0.25,
+"end": 3.887
+},
+{
+"scene": "muskel",
+"text": "An jedem Haar zieht ein winziger Muskel. Hau ruck, es steht!",
+"start": 4.037,
+"end": 7.033
+},
+{
+"scene": "warm",
+"text": "Wird dir davon warm? Nein!",
+"start": 7.233,
+"end": 8.587
+},
+{
+"scene": "katze",
+"text": "Der Katze schon: Ihr Fell wird dick wie eine Winterjacke.",
+"start": 8.787,
+"end": 11.776
+},
+{
+"scene": "hund",
+"text": "Und kommt ein Hund, sieht sie plötzlich riesig aus!",
+"start": 11.976,
+"end": 14.515
+},
+{
+"scene": "du",
+"text": "Dein Körper versucht denselben Trick. Aber dein Fell ist längst weg!",
+"start": 14.865,
+"end": 18.353
+},
+{
+"scene": "ende",
+"text": "Und warum ist Gähnen ansteckend?",
+"start": 18.653,
+"end": 20.315
+}
+]

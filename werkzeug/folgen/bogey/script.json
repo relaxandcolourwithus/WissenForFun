@@ -1,0 +1,10 @@
+[
+["hook", "Volltreffer! Und genau jetzt sitzt er in der Falle!", 0.15],
+["rest", "Noch hundertneunundsechzig Punkte, drei Pfeile: unmöglich!", 0.15],
+["mehr", "Mit hundertsiebzig könnte er sofort gewinnen. Hä?", 0.2],
+["doppel", "Der letzte Pfeil muss in ein Doppelfeld. Oder genau in die Mitte.", 0.2],
+["geht", "Hundertsiebzig geht: sechzig, sechzig, Mitte. Sieg!", 0.3],
+["geht_nicht", "Bei ihm bleiben am Ende neunundvierzig. Dieses Feld gibt es nicht!", 0.2],
+["profi", "Sieben solche Pechzahlen gibt es. Profis weichen ihnen aus.", 0.2],
+["ende", "Und was war dein bester Wurf?", 0.9]
+]

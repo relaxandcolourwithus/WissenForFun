@@ -1,0 +1,4 @@
+- Autorevue (Rad etwas langsamer als der Bildtakt wirkt rückwärts, im Gleichtakt steht es): https://autorevue.at/ratgeber/wagon-wheel-illusion
+- Live Science (meist 24 Bilder pro Sekunde, Gehirn wählt den kürzesten Weg): https://www.livescience.com/32406-what-makes-wheels-appear-to-spin-backward.html
+- Wikipedia, Wagon-wheel effect: https://en.wikipedia.org/wiki/Wagon-wheel_effect
+- Versuch im Video: echter Bildtakt von 30 Bildern pro Sekunde, das Rad dreht sich von Bild zu Bild immer weiter, siehe test() in scenes.js.
